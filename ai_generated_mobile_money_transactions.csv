@@ -1,0 +1,1001 @@
+step,type,amount,nameOrig,oldbalanceOrg,newbalanceOrig,nameDest,oldbalanceDest,newbalanceDest,account_age_days,transactions_last_hour,new_recipient,transaction_description,isFraud
+550,TRANSFER,1618.55,C1000000000,5257.54,3638.99,M2000000000,5834.8,7453.35,1709,0,0,Routine mobile money transaction to a known recipient.,0
+459,DEBIT,1750.85,C1000000001,43809.24,42058.39,M2000000001,46646.9,48397.76,1694,3,0,Routine mobile money transaction to a known recipient.,0
+229,TRANSFER,914.35,C1000000002,59574.95,58660.59,M2000000002,42091.44,43005.79,1660,3,0,Routine mobile money transaction to a known recipient.,0
+132,CASH_OUT,826.64,C1000000003,68193.74,67367.09,M2000000003,26153.27,26979.91,814,2,0,Routine mobile money transaction to a known recipient.,0
+637,CASH_OUT,2945.65,C1000000004,72809.33,69863.68,M2000000004,44983.37,47929.02,2539,2,0,Routine mobile money transaction to a known recipient.,0
+616,CASH_OUT,3740.57,C1000000005,90459.58,86719.01,M2000000005,19194.56,22935.13,2280,0,0,Routine mobile money transaction to a known recipient.,0
+500,CASH_OUT,2718.82,C1000000006,74402.17,71683.35,M2000000006,34685.88,37404.7,287,2,0,Routine mobile money transaction to a known recipient.,0
+97,PAYMENT,3104.16,C1000000007,79916.74,76812.57,M2000000007,7583.74,10687.91,2125,2,0,Routine mobile money transaction to a known recipient.,0
+118,PAYMENT,3895.07,C1000000008,72836.09,68941.01,M2000000008,24699.07,28594.15,2426,1,1,Funds transferred to a recipient with no previous transaction history.,0
+261,PAYMENT,562.05,C1000000009,42742.29,42180.24,M2000000009,39864.77,40426.82,2365,3,0,Routine mobile money transaction to a known recipient.,0
+283,PAYMENT,2050.69,C1000000010,70925.1,68874.42,M2000000010,27136.22,29186.91,219,2,1,Funds transferred to a recipient with no previous transaction history.,0
+302,TRANSFER,13171.9,C1000000011,43080.88,29908.99,M2000000011,23100.29,36272.19,74,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+356,PAYMENT,4560.14,C1000000012,87851.77,83291.63,M2000000012,46605.91,51166.06,1074,3,0,Routine mobile money transaction to a known recipient.,0
+51,TRANSFER,3952.52,C1000000013,59747.39,55794.87,M2000000013,30335.75,34288.27,1953,0,0,Routine mobile money transaction to a known recipient.,0
+420,PAYMENT,4672.49,C1000000014,27411.07,22738.58,M2000000014,8276.03,12948.52,2916,1,0,Routine mobile money transaction to a known recipient.,0
+309,CASH_IN,4605.0,C1000000015,61171.17,56566.17,M2000000015,19950.14,24555.14,1944,2,0,Routine mobile money transaction to a known recipient.,0
+75,CASH_OUT,4016.24,C1000000016,42826.03,38809.79,M2000000016,26869.78,30886.02,206,2,0,Routine mobile money transaction to a known recipient.,0
+179,TRANSFER,2333.84,C1000000017,60771.48,58437.64,M2000000017,1642.33,3976.18,564,0,0,Routine mobile money transaction to a known recipient.,0
+662,CASH_OUT,2892.38,C1000000018,34589.95,31697.57,M2000000018,39024.79,41917.17,1293,3,0,Routine mobile money transaction to a known recipient.,0
+476,CASH_OUT,1071.28,C1000000019,19122.96,18051.68,M2000000019,20731.21,21802.48,1056,0,0,Routine mobile money transaction to a known recipient.,0
+723,PAYMENT,930.47,C1000000020,42745.22,41814.75,M2000000020,21339.45,22269.91,416,0,0,Routine mobile money transaction to a known recipient.,0
+590,CASH_OUT,2346.48,C1000000021,58659.91,56313.43,M2000000021,3285.43,5631.91,518,3,0,Routine mobile money transaction to a known recipient.,0
+644,PAYMENT,2642.96,C1000000022,52216.14,49573.17,M2000000022,38267.81,40910.78,2639,1,0,Routine mobile money transaction to a known recipient.,0
+87,CASH_OUT,4310.31,C1000000023,66179.96,61869.65,M2000000023,20436.71,24747.02,889,2,0,Routine mobile money transaction to a known recipient.,0
+328,TRANSFER,4200.55,C1000000024,26952.11,22751.56,M2000000024,33594.64,37795.18,922,2,0,Routine mobile money transaction to a known recipient.,0
+96,CASH_IN,4001.58,C1000000025,27627.36,23625.78,M2000000025,4972.07,8973.65,2716,3,0,Routine mobile money transaction to a known recipient.,0
+735,TRANSFER,3019.96,C1000000026,94718.92,91698.97,M2000000026,7054.09,10074.05,2951,3,0,Routine mobile money transaction to a known recipient.,0
+548,CASH_OUT,443.76,C1000000027,85572.17,85128.41,M2000000027,6138.84,6582.6,419,2,1,Funds transferred to a recipient with no previous transaction history.,0
+707,PAYMENT,3522.69,C1000000028,36907.26,33384.57,M2000000028,41255.37,44778.06,2010,3,0,Routine mobile money transaction to a known recipient.,0
+500,PAYMENT,1347.64,C1000000029,57444.48,56096.84,M2000000029,21806.33,23153.96,2398,3,0,Routine mobile money transaction to a known recipient.,0
+736,TRANSFER,3901.0,C1000000030,98609.89,94708.9,M2000000030,23553.27,27454.27,682,3,0,Routine mobile money transaction to a known recipient.,0
+278,DEBIT,122.12,C1000000031,65180.43,65058.31,M2000000031,12894.38,13016.51,2663,1,0,Routine mobile money transaction to a known recipient.,0
+146,PAYMENT,4922.17,C1000000032,30869.2,25947.03,M2000000032,919.53,5841.7,531,1,0,Routine mobile money transaction to a known recipient.,0
+588,PAYMENT,4077.12,C1000000033,43498.57,39421.45,M2000000033,24873.24,28950.37,130,0,0,Routine mobile money transaction to a known recipient.,0
+455,CASH_OUT,64.87,C1000000034,74557.53,74492.67,M2000000034,12536.53,12601.4,2164,1,0,Routine mobile money transaction to a known recipient.,0
+705,PAYMENT,4192.15,C1000000035,38617.78,34425.63,M2000000035,47931.36,52123.51,791,3,0,Routine mobile money transaction to a known recipient.,0
+113,CASH_IN,3019.73,C1000000036,32425.9,29406.18,M2000000036,17783.64,20803.36,883,2,1,Funds transferred to a recipient with no previous transaction history.,0
+312,PAYMENT,3055.92,C1000000037,95638.26,92582.34,M2000000037,6750.06,9805.98,1423,2,0,Routine mobile money transaction to a known recipient.,0
+482,CASH_OUT,165.6,C1000000038,52154.79,51989.19,M2000000038,29842.14,30007.75,1852,0,0,Routine mobile money transaction to a known recipient.,0
+616,TRANSFER,26340.68,C1000000039,44215.39,17874.71,M2000000039,35246.28,61586.96,73,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+524,DEBIT,1239.55,C1000000040,70996.16,69756.62,M2000000040,13607.26,14846.8,220,3,1,Funds transferred to a recipient with no previous transaction history.,0
+12,TRANSFER,9121.19,C1000000041,70603.22,61482.03,M2000000041,26065.03,35186.23,49,5,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+710,PAYMENT,4366.0,C1000000042,67584.42,63218.42,M2000000042,34613.83,38979.83,1889,0,0,Routine mobile money transaction to a known recipient.,0
+288,TRANSFER,4517.79,C1000000043,9901.6,5383.82,M2000000043,33495.87,38013.66,1381,1,0,Routine mobile money transaction to a known recipient.,0
+519,PAYMENT,4626.99,C1000000044,34721.21,30094.22,M2000000044,6026.13,10653.12,1907,1,0,Routine mobile money transaction to a known recipient.,0
+402,CASH_OUT,4622.74,C1000000045,50050.35,45427.61,M2000000045,43102.13,47724.87,1611,0,0,Routine mobile money transaction to a known recipient.,0
+171,PAYMENT,3226.29,C1000000046,16453.85,13227.57,M2000000046,3847.66,7073.95,1272,3,0,Routine mobile money transaction to a known recipient.,0
+397,CASH_OUT,3626.59,C1000000047,56251.67,52625.09,M2000000047,39536.16,43162.74,453,3,0,Routine mobile money transaction to a known recipient.,0
+414,PAYMENT,4431.03,C1000000048,7318.07,2887.05,M2000000048,43504.94,47935.97,1539,1,0,Routine mobile money transaction to a known recipient.,0
+29,CASH_IN,935.51,C1000000049,11652.82,10717.31,M2000000049,474.27,1409.78,1387,2,0,Routine mobile money transaction to a known recipient.,0
+266,PAYMENT,2015.64,C1000000050,87999.33,85983.69,M2000000050,49204.17,51219.81,334,3,0,Routine mobile money transaction to a known recipient.,0
+376,CASH_IN,1688.49,C1000000051,5317.9,3629.42,M2000000051,23365.54,25054.03,429,1,0,Routine mobile money transaction to a known recipient.,0
+585,CASH_OUT,1488.58,C1000000052,6698.02,5209.45,M2000000052,49386.12,50874.7,2071,3,0,Routine mobile money transaction to a known recipient.,0
+380,CASH_IN,1964.23,C1000000053,80808.99,78844.75,M2000000053,12949.13,14913.37,1053,1,0,Routine mobile money transaction to a known recipient.,0
+564,TRANSFER,44560.32,C1000000054,63274.08,18713.76,M2000000054,8351.7,52912.02,46,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+226,TRANSFER,23071.11,C1000000055,53705.41,30634.3,M2000000055,11533.49,34604.6,63,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+727,DEBIT,193.29,C1000000056,81073.12,80879.83,M2000000056,31488.9,31682.19,2643,1,0,Routine mobile money transaction to a known recipient.,0
+216,CASH_OUT,46748.85,C1000000057,77032.66,30283.8,M2000000057,34801.03,81549.88,61,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+357,TRANSFER,2322.27,C1000000058,8312.19,5989.92,M2000000058,44746.07,47068.34,870,2,0,Routine mobile money transaction to a known recipient.,0
+170,CASH_IN,4388.53,C1000000059,9215.78,4827.25,M2000000059,42609.68,46998.21,2772,0,1,Funds transferred to a recipient with no previous transaction history.,0
+251,PAYMENT,3279.66,C1000000060,29001.66,25722.01,M2000000060,254.11,3533.76,1508,3,1,Funds transferred to a recipient with no previous transaction history.,0
+593,CASH_OUT,27314.41,C1000000061,69909.58,42595.17,M2000000061,3806.54,31120.95,70,11,0,Several transactions completed within one hour.,1
+40,CASH_IN,4415.7,C1000000062,59275.3,54859.6,M2000000062,33105.6,37521.3,407,1,0,Routine mobile money transaction to a known recipient.,0
+571,PAYMENT,1342.47,C1000000063,67552.92,66210.45,M2000000063,42529.09,43871.56,1375,3,0,Routine mobile money transaction to a known recipient.,0
+700,CASH_OUT,1676.7,C1000000064,15054.24,13377.53,M2000000064,34949.54,36626.24,2694,1,0,Routine mobile money transaction to a known recipient.,0
+363,CASH_OUT,4405.55,C1000000065,83452.59,79047.05,M2000000065,6443.49,10849.04,915,2,0,Routine mobile money transaction to a known recipient.,0
+224,CASH_OUT,4544.42,C1000000066,76880.4,72335.98,M2000000066,12934.42,17478.84,2219,1,0,Routine mobile money transaction to a known recipient.,0
+365,CASH_IN,1638.9,C1000000067,40786.06,39147.16,M2000000067,453.62,2092.52,1346,2,0,Routine mobile money transaction to a known recipient.,0
+572,CASH_OUT,9814.13,C1000000068,96484.24,86670.11,M2000000068,17093.61,26907.74,30,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+192,CASH_OUT,3770.96,C1000000069,78231.14,74460.18,M2000000069,47364.89,51135.85,367,3,0,Routine mobile money transaction to a known recipient.,0
+270,PAYMENT,346.08,C1000000070,12095.97,11749.89,M2000000070,42620.73,42966.81,975,1,0,Routine mobile money transaction to a known recipient.,0
+33,TRANSFER,4844.7,C1000000071,41443.16,36598.46,M2000000071,3281.31,8126.01,852,0,1,Funds transferred to a recipient with no previous transaction history.,0
+516,CASH_OUT,2448.33,C1000000072,20099.14,17650.81,M2000000072,23426.97,25875.3,2596,1,0,Routine mobile money transaction to a known recipient.,0
+130,DEBIT,2262.42,C1000000073,70899.81,68637.39,M2000000073,11038.48,13300.9,128,0,0,Routine mobile money transaction to a known recipient.,0
+21,PAYMENT,1157.97,C1000000074,19350.5,18192.53,M2000000074,21616.74,22774.71,1652,1,0,Routine mobile money transaction to a known recipient.,0
+570,TRANSFER,4288.23,C1000000075,47018.38,42730.16,M2000000075,15597.6,19885.83,173,0,0,Routine mobile money transaction to a known recipient.,0
+271,TRANSFER,1157.47,C1000000076,66908.35,65750.87,M2000000076,18426.32,19583.79,2070,0,0,Routine mobile money transaction to a known recipient.,0
+27,TRANSFER,29445.48,C1000000077,13660.63,0.0,M2000000077,7682.9,37128.38,60,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+558,PAYMENT,3807.51,C1000000078,8089.99,4282.48,M2000000078,46042.39,49849.9,2524,3,0,Routine mobile money transaction to a known recipient.,0
+726,PAYMENT,16.15,C1000000079,28516.3,28500.15,M2000000079,27920.63,27936.78,2592,3,1,Funds transferred to a recipient with no previous transaction history.,0
+274,PAYMENT,1352.28,C1000000080,48245.91,46893.64,M2000000080,581.03,1933.3,1457,3,0,Routine mobile money transaction to a known recipient.,0
+425,TRANSFER,22799.53,C1000000081,76920.63,54121.1,M2000000081,47632.43,70431.96,38,8,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+592,CASH_IN,2407.73,C1000000082,98732.95,96325.22,M2000000082,7124.78,9532.51,1201,3,1,Funds transferred to a recipient with no previous transaction history.,0
+225,TRANSFER,14465.73,C1000000083,94417.56,79951.83,M2000000083,3620.81,18086.54,33,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+90,CASH_IN,1759.63,C1000000084,35599.0,33839.37,M2000000084,48873.32,50632.95,2726,1,1,Funds transferred to a recipient with no previous transaction history.,0
+635,PAYMENT,4004.93,C1000000085,95397.25,91392.32,M2000000085,6211.0,10215.93,195,0,0,Routine mobile money transaction to a known recipient.,0
+318,CASH_IN,4681.7,C1000000086,93844.17,89162.47,M2000000086,47367.52,52049.22,2360,1,0,Routine mobile money transaction to a known recipient.,0
+22,PAYMENT,3065.17,C1000000087,57535.14,54469.97,M2000000087,29873.79,32938.96,2520,3,1,Funds transferred to a recipient with no previous transaction history.,0
+87,PAYMENT,3221.45,C1000000088,12754.85,9533.4,M2000000088,3017.6,6239.06,898,1,0,Routine mobile money transaction to a known recipient.,0
+733,PAYMENT,2401.6,C1000000089,49667.35,47265.74,M2000000089,37213.95,39615.56,1356,2,0,Routine mobile money transaction to a known recipient.,0
+352,PAYMENT,3296.95,C1000000090,73324.17,70027.22,M2000000090,11422.74,14719.69,396,1,0,Routine mobile money transaction to a known recipient.,0
+353,PAYMENT,2471.45,C1000000091,11858.85,9387.4,M2000000091,1532.63,4004.08,1827,0,0,Routine mobile money transaction to a known recipient.,0
+732,PAYMENT,879.22,C1000000092,85393.3,84514.08,M2000000092,31438.24,32317.47,1838,0,0,Routine mobile money transaction to a known recipient.,0
+117,DEBIT,4938.37,C1000000093,59974.16,55035.79,M2000000093,21930.77,26869.14,2289,2,0,Routine mobile money transaction to a known recipient.,0
+186,DEBIT,3034.88,C1000000094,67225.89,64191.01,M2000000094,49606.67,52641.55,2472,1,0,Routine mobile money transaction to a known recipient.,0
+100,TRANSFER,1061.2,C1000000095,27400.25,26339.04,M2000000095,38800.01,39861.21,619,2,0,Routine mobile money transaction to a known recipient.,0
+553,TRANSFER,906.62,C1000000096,22192.81,21286.19,M2000000096,42719.25,43625.87,1029,1,0,Routine mobile money transaction to a known recipient.,0
+145,TRANSFER,44183.75,C1000000097,67949.02,23765.28,M2000000097,4763.08,48946.82,14,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+676,TRANSFER,48623.55,C1000000098,35893.06,0.0,M2000000098,38673.66,87297.21,66,8,0,Several transactions completed within one hour.,1
+361,TRANSFER,2274.41,C1000000099,47633.87,45359.46,M2000000099,33469.52,35743.93,719,1,0,Routine mobile money transaction to a known recipient.,0
+121,DEBIT,1251.08,C1000000100,20868.98,19617.9,M2000000100,8380.96,9632.05,1796,0,0,Routine mobile money transaction to a known recipient.,0
+719,PAYMENT,1790.09,C1000000101,81538.66,79748.57,M2000000101,29267.72,31057.81,2302,3,0,Routine mobile money transaction to a known recipient.,0
+282,PAYMENT,2704.13,C1000000102,16682.23,13978.1,M2000000102,11556.55,14260.68,2029,1,0,Routine mobile money transaction to a known recipient.,0
+206,CASH_IN,619.33,C1000000103,35034.83,34415.5,M2000000103,25361.74,25981.07,287,2,0,Routine mobile money transaction to a known recipient.,0
+185,PAYMENT,1992.92,C1000000104,6651.08,4658.16,M2000000104,16156.53,18149.45,2379,2,0,Routine mobile money transaction to a known recipient.,0
+638,PAYMENT,1278.58,C1000000105,55563.27,54284.69,M2000000105,6287.08,7565.66,2564,3,0,Routine mobile money transaction to a known recipient.,0
+669,CASH_OUT,3526.36,C1000000106,97141.64,93615.29,M2000000106,4695.04,8221.39,2883,3,0,Routine mobile money transaction to a known recipient.,0
+414,DEBIT,4342.03,C1000000107,84620.95,80278.92,M2000000107,47230.71,51572.74,175,0,0,Routine mobile money transaction to a known recipient.,0
+1,PAYMENT,3093.06,C1000000108,15745.43,12652.38,M2000000108,39775.52,42868.58,392,3,0,Routine mobile money transaction to a known recipient.,0
+704,CASH_OUT,3297.84,C1000000109,38114.5,34816.66,M2000000109,7964.37,11262.21,1417,1,0,Routine mobile money transaction to a known recipient.,0
+324,CASH_IN,4886.1,C1000000110,13595.76,8709.66,M2000000110,14434.28,19320.38,1202,0,0,Routine mobile money transaction to a known recipient.,0
+279,PAYMENT,3828.3,C1000000111,90630.69,86802.38,M2000000111,43894.56,47722.86,1757,1,0,Routine mobile money transaction to a known recipient.,0
+76,DEBIT,4090.99,C1000000112,5547.07,1456.08,M2000000112,16229.29,20320.28,1457,2,0,Routine mobile money transaction to a known recipient.,0
+102,PAYMENT,2821.56,C1000000113,27566.69,24745.13,M2000000113,18662.59,21484.15,2965,0,0,Routine mobile money transaction to a known recipient.,0
+328,TRANSFER,32155.19,C1000000114,52542.3,20387.12,M2000000114,27118.18,59273.37,78,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+293,PAYMENT,2401.12,C1000000115,41118.58,38717.47,M2000000115,19941.14,22342.26,2766,0,0,Routine mobile money transaction to a known recipient.,0
+427,CASH_OUT,2388.71,C1000000116,75953.19,73564.48,M2000000116,35774.55,38163.26,132,1,0,Routine mobile money transaction to a known recipient.,0
+715,CASH_IN,986.93,C1000000117,90312.9,89325.97,M2000000117,12174.11,13161.05,1104,0,0,Routine mobile money transaction to a known recipient.,0
+373,DEBIT,993.8,C1000000118,20801.5,19807.7,M2000000118,30867.59,31861.39,230,1,0,Routine mobile money transaction to a known recipient.,0
+658,CASH_OUT,1543.38,C1000000119,34574.23,33030.85,M2000000119,30516.69,32060.07,2888,3,0,Routine mobile money transaction to a known recipient.,0
+39,DEBIT,4883.86,C1000000120,16706.15,11822.29,M2000000120,42970.79,47854.65,2227,2,1,Funds transferred to a recipient with no previous transaction history.,0
+452,PAYMENT,3548.14,C1000000121,29373.46,25825.32,M2000000121,48146.34,51694.48,2449,0,0,Routine mobile money transaction to a known recipient.,0
+118,CASH_IN,4080.59,C1000000122,15668.91,11588.33,M2000000122,129.2,4209.79,1285,1,1,Funds transferred to a recipient with no previous transaction history.,0
+584,PAYMENT,2971.76,C1000000123,44047.7,41075.95,M2000000123,41993.07,44964.82,610,3,0,Routine mobile money transaction to a known recipient.,0
+167,PAYMENT,2787.62,C1000000124,74536.02,71748.4,M2000000124,42558.71,45346.33,948,1,0,Routine mobile money transaction to a known recipient.,0
+673,PAYMENT,486.72,C1000000125,27347.38,26860.66,M2000000125,43462.98,43949.7,1552,2,0,Routine mobile money transaction to a known recipient.,0
+590,CASH_OUT,487.62,C1000000126,24587.69,24100.07,M2000000126,31898.04,32385.66,2942,3,0,Routine mobile money transaction to a known recipient.,0
+554,PAYMENT,301.69,C1000000127,61719.46,61417.77,M2000000127,33792.06,34093.75,1010,2,0,Routine mobile money transaction to a known recipient.,0
+102,DEBIT,3590.81,C1000000128,82777.17,79186.36,M2000000128,30160.97,33751.78,2596,3,0,Routine mobile money transaction to a known recipient.,0
+648,PAYMENT,1378.06,C1000000129,89948.13,88570.07,M2000000129,9593.37,10971.43,1095,0,0,Routine mobile money transaction to a known recipient.,0
+539,DEBIT,1724.37,C1000000130,11423.19,9698.83,M2000000130,40017.83,41742.19,797,3,0,Routine mobile money transaction to a known recipient.,0
+342,PAYMENT,1363.03,C1000000131,26928.77,25565.75,M2000000131,22842.93,24205.96,1825,1,0,Routine mobile money transaction to a known recipient.,0
+264,PAYMENT,4970.76,C1000000132,74411.8,69441.04,M2000000132,23260.28,28231.04,2907,2,0,Routine mobile money transaction to a known recipient.,0
+618,PAYMENT,452.95,C1000000133,76709.59,76256.64,M2000000133,8523.9,8976.85,2590,2,0,Routine mobile money transaction to a known recipient.,0
+237,CASH_IN,2257.35,C1000000134,80567.75,78310.4,M2000000134,46358.89,48616.24,746,3,0,Routine mobile money transaction to a known recipient.,0
+149,TRANSFER,48837.41,C1000000135,56295.93,7458.52,M2000000135,42101.66,90939.07,5,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+500,CASH_IN,1292.67,C1000000136,62806.21,61513.54,M2000000136,25341.92,26634.59,545,0,0,Routine mobile money transaction to a known recipient.,0
+449,PAYMENT,190.44,C1000000137,39212.96,39022.52,M2000000137,4382.14,4572.58,570,0,0,Routine mobile money transaction to a known recipient.,0
+143,TRANSFER,22864.17,C1000000138,53989.55,31125.38,M2000000138,45969.6,68833.77,23,5,0,Several transactions completed within one hour.,1
+158,CASH_OUT,43314.12,C1000000139,56274.6,12960.48,M2000000139,31397.5,74711.63,12,5,0,Several transactions completed within one hour.,1
+405,CASH_OUT,44062.55,C1000000140,33944.52,0.0,M2000000140,4045.96,48108.52,6,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+289,CASH_IN,777.42,C1000000141,83135.65,82358.24,M2000000141,6626.23,7403.65,1901,1,0,Routine mobile money transaction to a known recipient.,0
+25,TRANSFER,2440.44,C1000000142,21609.67,19169.23,M2000000142,25128.3,27568.74,1223,1,0,Routine mobile money transaction to a known recipient.,0
+128,PAYMENT,617.59,C1000000143,12596.71,11979.12,M2000000143,38836.18,39453.77,1053,3,1,Funds transferred to a recipient with no previous transaction history.,0
+43,DEBIT,1565.96,C1000000144,15038.15,13472.18,M2000000144,32041.32,33607.28,935,0,0,Routine mobile money transaction to a known recipient.,0
+642,PAYMENT,3254.5,C1000000145,79172.35,75917.85,M2000000145,22990.02,26244.52,2604,0,0,Routine mobile money transaction to a known recipient.,0
+149,PAYMENT,3773.73,C1000000146,45882.03,42108.31,M2000000146,8533.24,12306.96,2040,0,0,Routine mobile money transaction to a known recipient.,0
+615,CASH_IN,1523.34,C1000000147,10917.72,9394.38,M2000000147,25471.11,26994.45,972,3,0,Routine mobile money transaction to a known recipient.,0
+690,CASH_OUT,1170.9,C1000000148,67293.75,66122.85,M2000000148,42400.79,43571.7,1493,3,0,Routine mobile money transaction to a known recipient.,0
+526,CASH_IN,4434.16,C1000000149,39937.14,35502.98,M2000000149,20706.49,25140.64,1687,2,0,Routine mobile money transaction to a known recipient.,0
+591,CASH_OUT,1941.52,C1000000150,50727.69,48786.17,M2000000150,959.61,2901.14,599,1,0,Routine mobile money transaction to a known recipient.,0
+493,PAYMENT,3408.06,C1000000151,35732.54,32324.47,M2000000151,41715.17,45123.23,2001,0,0,Routine mobile money transaction to a known recipient.,0
+703,TRANSFER,4009.67,C1000000152,15424.94,11415.27,M2000000152,27397.97,31407.64,262,0,1,Funds transferred to a recipient with no previous transaction history.,0
+594,PAYMENT,1337.44,C1000000153,87142.74,85805.3,M2000000153,12173.9,13511.33,718,3,0,Routine mobile money transaction to a known recipient.,0
+105,PAYMENT,1885.68,C1000000154,79576.57,77690.89,M2000000154,44604.23,46489.92,1549,1,0,Routine mobile money transaction to a known recipient.,0
+242,CASH_IN,3296.87,C1000000155,12259.6,8962.73,M2000000155,13968.39,17265.26,514,3,0,Routine mobile money transaction to a known recipient.,0
+200,CASH_IN,4509.79,C1000000156,67638.62,63128.83,M2000000156,44755.89,49265.68,878,2,0,Routine mobile money transaction to a known recipient.,0
+101,CASH_OUT,4448.06,C1000000157,75056.21,70608.15,M2000000157,25611.1,30059.16,945,0,0,Routine mobile money transaction to a known recipient.,0
+17,TRANSFER,6710.98,C1000000158,81202.4,74491.42,M2000000158,5268.38,11979.36,87,8,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+499,TRANSFER,3690.17,C1000000159,97221.25,93531.08,M2000000159,47115.77,50805.94,2040,2,0,Routine mobile money transaction to a known recipient.,0
+550,CASH_OUT,878.81,C1000000160,77615.4,76736.6,M2000000160,13252.32,14131.13,1374,1,0,Routine mobile money transaction to a known recipient.,0
+561,CASH_IN,2578.14,C1000000161,64343.04,61764.9,M2000000161,19096.98,21675.12,1336,3,0,Routine mobile money transaction to a known recipient.,0
+149,CASH_OUT,1310.96,C1000000162,50434.25,49123.29,M2000000162,44790.73,46101.69,1730,1,0,Routine mobile money transaction to a known recipient.,0
+288,CASH_IN,2376.94,C1000000163,92428.23,90051.3,M2000000163,26038.41,28415.34,859,0,0,Routine mobile money transaction to a known recipient.,0
+124,PAYMENT,649.2,C1000000164,26338.48,25689.29,M2000000164,18608.35,19257.55,872,1,1,Funds transferred to a recipient with no previous transaction history.,0
+122,DEBIT,826.78,C1000000165,23759.7,22932.91,M2000000165,44346.25,45173.03,2551,3,0,Routine mobile money transaction to a known recipient.,0
+661,PAYMENT,4308.24,C1000000166,28962.9,24654.66,M2000000166,37752.1,42060.33,2634,2,0,Routine mobile money transaction to a known recipient.,0
+662,TRANSFER,3743.48,C1000000167,10116.53,6373.05,M2000000167,16002.99,19746.47,2375,3,0,Routine mobile money transaction to a known recipient.,0
+463,TRANSFER,4687.57,C1000000168,13727.73,9040.17,M2000000168,48256.49,52944.05,859,2,1,Funds transferred to a recipient with no previous transaction history.,0
+703,PAYMENT,4205.11,C1000000169,61083.03,56877.92,M2000000169,25418.03,29623.14,550,0,0,Routine mobile money transaction to a known recipient.,0
+136,CASH_IN,766.33,C1000000170,88328.15,87561.82,M2000000170,21690.03,22456.36,1143,2,0,Routine mobile money transaction to a known recipient.,0
+224,PAYMENT,56.56,C1000000171,99221.95,99165.38,M2000000171,4958.9,5015.47,2266,2,0,Routine mobile money transaction to a known recipient.,0
+66,TRANSFER,3291.23,C1000000172,82436.25,79145.02,M2000000172,30748.91,34040.14,2610,3,0,Routine mobile money transaction to a known recipient.,0
+209,DEBIT,3921.12,C1000000173,77294.12,73373.0,M2000000173,1765.57,5686.69,2637,1,0,Routine mobile money transaction to a known recipient.,0
+101,CASH_IN,3750.23,C1000000174,34032.4,30282.17,M2000000174,43832.54,47582.77,2724,2,0,Routine mobile money transaction to a known recipient.,0
+742,CASH_IN,1933.03,C1000000175,25634.86,23701.84,M2000000175,6891.14,8824.17,1245,3,0,Routine mobile money transaction to a known recipient.,0
+20,DEBIT,3481.13,C1000000176,38771.84,35290.7,M2000000176,39709.87,43191.0,2542,1,1,Funds transferred to a recipient with no previous transaction history.,0
+536,DEBIT,4372.57,C1000000177,60098.46,55725.89,M2000000177,28074.23,32446.8,615,0,0,Routine mobile money transaction to a known recipient.,0
+406,PAYMENT,4026.9,C1000000178,52334.29,48307.39,M2000000178,3852.91,7879.81,2296,2,1,Funds transferred to a recipient with no previous transaction history.,0
+685,PAYMENT,3732.17,C1000000179,83387.41,79655.25,M2000000179,26014.83,29747.0,1427,2,0,Routine mobile money transaction to a known recipient.,0
+303,CASH_IN,1647.68,C1000000180,25958.14,24310.45,M2000000180,29911.26,31558.95,1296,2,0,Routine mobile money transaction to a known recipient.,0
+399,TRANSFER,4666.24,C1000000181,65436.85,60770.61,M2000000181,39282.58,43948.82,1926,1,0,Routine mobile money transaction to a known recipient.,0
+573,DEBIT,4200.61,C1000000182,60838.09,56637.48,M2000000182,9223.81,13424.43,164,1,0,Routine mobile money transaction to a known recipient.,0
+563,TRANSFER,834.82,C1000000183,60715.51,59880.7,M2000000183,34883.53,35718.35,1732,1,1,Funds transferred to a recipient with no previous transaction history.,0
+74,TRANSFER,1303.89,C1000000184,48864.62,47560.73,M2000000184,24045.3,25349.19,1011,0,0,Routine mobile money transaction to a known recipient.,0
+313,TRANSFER,3533.03,C1000000185,90871.77,87338.73,M2000000185,45469.51,49002.54,1715,2,1,Funds transferred to a recipient with no previous transaction history.,0
+548,CASH_IN,295.83,C1000000186,42889.42,42593.59,M2000000186,46131.15,46426.98,775,3,0,Routine mobile money transaction to a known recipient.,0
+270,CASH_IN,1420.9,C1000000187,31193.39,29772.49,M2000000187,13780.62,15201.52,707,3,0,Routine mobile money transaction to a known recipient.,0
+228,CASH_OUT,1367.03,C1000000188,30473.21,29106.18,M2000000188,7819.09,9186.12,2104,0,0,Routine mobile money transaction to a known recipient.,0
+519,CASH_IN,322.64,C1000000189,55579.96,55257.33,M2000000189,20554.78,20877.42,2387,0,0,Routine mobile money transaction to a known recipient.,0
+426,CASH_IN,1191.55,C1000000190,17158.88,15967.33,M2000000190,44106.78,45298.33,761,3,0,Routine mobile money transaction to a known recipient.,0
+599,PAYMENT,3940.69,C1000000191,98057.33,94116.64,M2000000191,7248.25,11188.94,2279,1,0,Routine mobile money transaction to a known recipient.,0
+425,CASH_OUT,2831.0,C1000000192,62810.09,59979.09,M2000000192,17475.32,20306.32,2028,0,0,Routine mobile money transaction to a known recipient.,0
+664,CASH_IN,3602.84,C1000000193,69956.64,66353.8,M2000000193,27255.28,30858.12,984,2,0,Routine mobile money transaction to a known recipient.,0
+494,CASH_IN,4302.1,C1000000194,57139.67,52837.58,M2000000194,30645.01,34947.11,2180,1,1,Funds transferred to a recipient with no previous transaction history.,0
+98,PAYMENT,2428.63,C1000000195,85747.66,83319.03,M2000000195,33451.12,35879.75,942,1,1,Funds transferred to a recipient with no previous transaction history.,0
+611,TRANSFER,2306.21,C1000000196,15633.91,13327.7,M2000000196,17798.67,20104.88,677,3,1,Funds transferred to a recipient with no previous transaction history.,0
+214,CASH_IN,3933.53,C1000000197,20647.1,16713.58,M2000000197,16510.75,20444.28,1049,0,0,Routine mobile money transaction to a known recipient.,0
+680,CASH_IN,640.01,C1000000198,29271.87,28631.86,M2000000198,47331.9,47971.9,2216,3,0,Routine mobile money transaction to a known recipient.,0
+97,CASH_OUT,39740.56,C1000000199,49073.48,9332.92,M2000000199,45461.01,85201.57,63,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+709,TRANSFER,40925.49,C1000000200,42751.23,1825.74,M2000000200,4670.4,45595.89,39,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+72,TRANSFER,1026.79,C1000000201,76960.78,75933.98,M2000000201,13822.08,14848.88,97,3,0,Routine mobile money transaction to a known recipient.,0
+268,PAYMENT,1985.89,C1000000202,20005.71,18019.82,M2000000202,34794.96,36780.85,2057,1,0,Routine mobile money transaction to a known recipient.,0
+129,CASH_OUT,3071.23,C1000000203,98434.54,95363.31,M2000000203,7035.58,10106.81,348,2,0,Routine mobile money transaction to a known recipient.,0
+544,CASH_IN,1824.83,C1000000204,46830.72,45005.9,M2000000204,30764.9,32589.73,2005,0,0,Routine mobile money transaction to a known recipient.,0
+162,CASH_IN,3701.25,C1000000205,16631.22,12929.97,M2000000205,36259.28,39960.53,1242,2,0,Routine mobile money transaction to a known recipient.,0
+353,CASH_OUT,4410.82,C1000000206,6197.71,1786.89,M2000000206,27987.78,32398.6,1848,3,0,Routine mobile money transaction to a known recipient.,0
+434,CASH_IN,4116.56,C1000000207,86526.82,82410.26,M2000000207,40953.18,45069.74,2782,3,0,Routine mobile money transaction to a known recipient.,0
+226,CASH_IN,3800.32,C1000000208,48630.19,44829.88,M2000000208,17889.91,21690.23,1508,3,0,Routine mobile money transaction to a known recipient.,0
+417,PAYMENT,4400.31,C1000000209,15729.6,11329.29,M2000000209,4358.97,8759.28,1911,0,0,Routine mobile money transaction to a known recipient.,0
+176,TRANSFER,11388.74,C1000000210,76138.5,64749.76,M2000000210,32557.38,43946.12,41,5,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+272,PAYMENT,3692.96,C1000000211,29127.61,25434.65,M2000000211,1555.78,5248.74,2757,2,0,Routine mobile money transaction to a known recipient.,0
+1,CASH_IN,1581.45,C1000000212,20877.54,19296.09,M2000000212,32764.12,34345.57,2385,2,1,Funds transferred to a recipient with no previous transaction history.,0
+191,PAYMENT,1403.59,C1000000213,53702.2,52298.61,M2000000213,15265.53,16669.12,2328,1,0,Routine mobile money transaction to a known recipient.,0
+393,CASH_IN,3818.14,C1000000214,90842.75,87024.6,M2000000214,11638.16,15456.3,1038,1,0,Routine mobile money transaction to a known recipient.,0
+603,PAYMENT,3328.27,C1000000215,68719.57,65391.29,M2000000215,28022.03,31350.31,2347,1,0,Routine mobile money transaction to a known recipient.,0
+507,DEBIT,1903.72,C1000000216,17240.63,15336.91,M2000000216,20638.06,22541.78,231,3,0,Routine mobile money transaction to a known recipient.,0
+83,DEBIT,219.7,C1000000217,31603.55,31383.84,M2000000217,42917.08,43136.79,2993,1,1,Funds transferred to a recipient with no previous transaction history.,0
+73,TRANSFER,4131.93,C1000000218,98270.88,94138.94,M2000000218,31067.22,35199.16,1388,3,0,Routine mobile money transaction to a known recipient.,0
+676,CASH_OUT,4148.68,C1000000219,15695.14,11546.46,M2000000219,35184.3,39332.98,1621,3,0,Routine mobile money transaction to a known recipient.,0
+739,CASH_IN,1217.05,C1000000220,33620.2,32403.15,M2000000220,29917.87,31134.92,2457,3,0,Routine mobile money transaction to a known recipient.,0
+637,CASH_OUT,3653.93,C1000000221,88337.75,84683.82,M2000000221,43863.09,47517.02,130,3,1,Funds transferred to a recipient with no previous transaction history.,0
+268,PAYMENT,4462.59,C1000000222,84624.46,80161.87,M2000000222,14264.52,18727.11,1368,0,1,Funds transferred to a recipient with no previous transaction history.,0
+684,TRANSFER,49794.69,C1000000223,11045.89,0.0,M2000000223,41568.68,91363.36,50,8,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+8,CASH_IN,478.35,C1000000224,11145.25,10666.91,M2000000224,47791.22,48269.57,2018,0,0,Routine mobile money transaction to a known recipient.,0
+26,TRANSFER,24369.23,C1000000225,78518.57,54149.33,M2000000225,30096.17,54465.41,76,9,0,Several transactions completed within one hour.,1
+455,CASH_OUT,861.2,C1000000226,79936.22,79075.01,M2000000226,31980.28,32841.48,2670,3,0,Routine mobile money transaction to a known recipient.,0
+347,CASH_IN,1178.58,C1000000227,29954.19,28775.61,M2000000227,13578.44,14757.02,2213,1,0,Routine mobile money transaction to a known recipient.,0
+262,PAYMENT,2536.27,C1000000228,29167.2,26630.93,M2000000228,18092.65,20628.92,1200,1,0,Routine mobile money transaction to a known recipient.,0
+142,CASH_IN,708.72,C1000000229,49932.28,49223.56,M2000000229,31125.98,31834.71,451,0,0,Routine mobile money transaction to a known recipient.,0
+190,PAYMENT,1410.61,C1000000230,5523.05,4112.44,M2000000230,383.2,1793.81,1937,0,0,Routine mobile money transaction to a known recipient.,0
+363,PAYMENT,4221.18,C1000000231,59344.62,55123.44,M2000000231,25633.39,29854.57,691,0,0,Routine mobile money transaction to a known recipient.,0
+571,CASH_IN,1396.33,C1000000232,82729.63,81333.3,M2000000232,26579.97,27976.31,1457,0,1,Funds transferred to a recipient with no previous transaction history.,0
+558,PAYMENT,4372.37,C1000000233,99317.6,94945.23,M2000000233,6574.46,10946.83,486,1,0,Routine mobile money transaction to a known recipient.,0
+445,TRANSFER,22544.26,C1000000234,68739.59,46195.33,M2000000234,12908.66,35452.92,19,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+431,TRANSFER,42070.57,C1000000235,5199.87,0.0,M2000000235,35878.61,77949.17,69,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+594,CASH_IN,3022.94,C1000000236,41464.69,38441.75,M2000000236,22811.83,25834.76,2987,3,0,Routine mobile money transaction to a known recipient.,0
+41,CASH_IN,2985.64,C1000000237,43402.77,40417.13,M2000000237,16054.05,19039.7,1025,0,0,Routine mobile money transaction to a known recipient.,0
+210,TRANSFER,3346.18,C1000000238,61397.78,58051.6,M2000000238,506.56,3852.74,194,2,0,Routine mobile money transaction to a known recipient.,0
+678,CASH_IN,587.53,C1000000239,16453.05,15865.52,M2000000239,45122.67,45710.2,1653,1,0,Routine mobile money transaction to a known recipient.,0
+311,CASH_OUT,49606.85,C1000000240,55586.81,5979.96,M2000000240,22442.65,72049.5,2,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+505,PAYMENT,228.26,C1000000241,37600.9,37372.64,M2000000241,36458.67,36686.93,1326,2,0,Routine mobile money transaction to a known recipient.,0
+634,CASH_IN,1943.09,C1000000242,12373.39,10430.3,M2000000242,27126.72,29069.81,1220,2,0,Routine mobile money transaction to a known recipient.,0
+23,PAYMENT,1139.13,C1000000243,60030.3,58891.17,M2000000243,37967.55,39106.68,1913,3,0,Routine mobile money transaction to a known recipient.,0
+679,CASH_OUT,2915.17,C1000000244,72030.66,69115.49,M2000000244,34420.25,37335.42,2131,1,0,Routine mobile money transaction to a known recipient.,0
+669,PAYMENT,836.49,C1000000245,77381.15,76544.66,M2000000245,47332.22,48168.71,96,3,1,Funds transferred to a recipient with no previous transaction history.,0
+576,PAYMENT,1900.76,C1000000246,80213.42,78312.66,M2000000246,29799.44,31700.2,1532,2,0,Routine mobile money transaction to a known recipient.,0
+434,TRANSFER,21406.72,C1000000247,14999.62,0.0,M2000000247,8367.99,29774.7,56,4,0,Several transactions completed within one hour.,1
+363,TRANSFER,6239.15,C1000000248,41499.64,35260.49,M2000000248,1949.8,8188.95,59,8,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+485,DEBIT,808.52,C1000000249,48559.69,47751.16,M2000000249,14462.24,15270.76,1931,0,0,Routine mobile money transaction to a known recipient.,0
+77,CASH_OUT,21667.86,C1000000250,99511.51,77843.64,M2000000250,27269.06,48936.92,35,7,0,Several transactions completed within one hour.,1
+489,PAYMENT,766.41,C1000000251,78486.19,77719.79,M2000000251,49005.45,49771.86,2026,3,0,Routine mobile money transaction to a known recipient.,0
+109,PAYMENT,2713.11,C1000000252,38837.64,36124.53,M2000000252,41340.75,44053.86,910,2,0,Routine mobile money transaction to a known recipient.,0
+385,CASH_OUT,297.66,C1000000253,83915.41,83617.75,M2000000253,27241.38,27539.04,472,3,0,Routine mobile money transaction to a known recipient.,0
+273,PAYMENT,704.59,C1000000254,51445.29,50740.7,M2000000254,20088.94,20793.53,2620,1,0,Routine mobile money transaction to a known recipient.,0
+520,PAYMENT,1509.44,C1000000255,48837.32,47327.88,M2000000255,36540.9,38050.34,1327,1,0,Routine mobile money transaction to a known recipient.,0
+267,CASH_IN,2382.97,C1000000256,96582.74,94199.77,M2000000256,45472.73,47855.71,2301,2,0,Routine mobile money transaction to a known recipient.,0
+184,DEBIT,2297.75,C1000000257,57185.64,54887.89,M2000000257,2887.05,5184.8,2383,2,1,Funds transferred to a recipient with no previous transaction history.,0
+582,CASH_OUT,4386.68,C1000000258,53725.73,49339.05,M2000000258,4683.62,9070.3,1695,2,1,Funds transferred to a recipient with no previous transaction history.,0
+704,TRANSFER,21889.85,C1000000259,46916.25,25026.41,M2000000259,30287.77,52177.61,75,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+365,PAYMENT,2890.62,C1000000260,43720.5,40829.88,M2000000260,41375.95,44266.57,1804,2,0,Routine mobile money transaction to a known recipient.,0
+147,PAYMENT,4980.65,C1000000261,65818.84,60838.19,M2000000261,14921.75,19902.4,1953,0,0,Routine mobile money transaction to a known recipient.,0
+114,TRANSFER,16522.14,C1000000262,25970.82,9448.68,M2000000262,36701.49,53223.63,69,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+204,PAYMENT,3441.73,C1000000263,17771.34,14329.6,M2000000263,14969.78,18411.51,772,1,0,Routine mobile money transaction to a known recipient.,0
+264,PAYMENT,1401.01,C1000000264,5842.01,4441.0,M2000000264,49891.04,51292.05,785,1,0,Routine mobile money transaction to a known recipient.,0
+549,TRANSFER,458.16,C1000000265,37469.33,37011.17,M2000000265,31645.32,32103.48,631,0,1,Funds transferred to a recipient with no previous transaction history.,0
+703,CASH_IN,4686.08,C1000000266,89020.31,84334.22,M2000000266,35001.71,39687.8,2325,2,0,Routine mobile money transaction to a known recipient.,0
+355,CASH_IN,2443.26,C1000000267,43675.12,41231.85,M2000000267,3300.49,5743.75,1031,3,0,Routine mobile money transaction to a known recipient.,0
+66,PAYMENT,3164.13,C1000000268,14589.41,11425.29,M2000000268,43447.21,46611.34,2105,0,1,Funds transferred to a recipient with no previous transaction history.,0
+290,CASH_IN,2508.12,C1000000269,68351.17,65843.05,M2000000269,10555.62,13063.74,2459,0,1,Funds transferred to a recipient with no previous transaction history.,0
+565,CASH_OUT,4019.38,C1000000270,91080.55,87061.17,M2000000270,16074.79,20094.16,1063,2,0,Routine mobile money transaction to a known recipient.,0
+281,PAYMENT,2749.41,C1000000271,25389.67,22640.25,M2000000271,20806.07,23555.48,1783,0,0,Routine mobile money transaction to a known recipient.,0
+660,CASH_IN,4444.41,C1000000272,83036.04,78591.63,M2000000272,27732.87,32177.28,2681,1,0,Routine mobile money transaction to a known recipient.,0
+703,PAYMENT,1217.24,C1000000273,81376.06,80158.82,M2000000273,27625.05,28842.29,2549,0,0,Routine mobile money transaction to a known recipient.,0
+354,CASH_IN,4584.79,C1000000274,20069.29,15484.5,M2000000274,44099.61,48684.4,2913,2,0,Routine mobile money transaction to a known recipient.,0
+96,CASH_OUT,17219.62,C1000000275,22958.75,5739.14,M2000000275,39150.83,56370.45,49,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+157,PAYMENT,4479.68,C1000000276,37335.22,32855.54,M2000000276,47022.43,51502.1,1201,0,0,Routine mobile money transaction to a known recipient.,0
+141,TRANSFER,4135.31,C1000000277,87322.06,83186.75,M2000000277,28590.46,32725.76,1732,2,0,Routine mobile money transaction to a known recipient.,0
+729,TRANSFER,21979.11,C1000000278,16022.15,0.0,M2000000278,2114.59,24093.7,56,8,0,Several transactions completed within one hour.,1
+523,PAYMENT,31.77,C1000000279,68306.61,68274.84,M2000000279,48302.38,48334.15,112,2,0,Routine mobile money transaction to a known recipient.,0
+101,TRANSFER,3515.68,C1000000280,79273.27,75757.59,M2000000280,32207.46,35723.14,1719,3,0,Routine mobile money transaction to a known recipient.,0
+227,PAYMENT,1931.75,C1000000281,15542.86,13611.12,M2000000281,31721.21,33652.96,1113,2,0,Routine mobile money transaction to a known recipient.,0
+649,DEBIT,271.25,C1000000282,44500.76,44229.51,M2000000282,35982.69,36253.94,1126,0,0,Routine mobile money transaction to a known recipient.,0
+162,PAYMENT,2366.69,C1000000283,69392.25,67025.57,M2000000283,30387.61,32754.29,1041,3,0,Routine mobile money transaction to a known recipient.,0
+540,DEBIT,4654.73,C1000000284,97586.22,92931.49,M2000000284,2609.93,7264.66,1917,3,0,Routine mobile money transaction to a known recipient.,0
+118,PAYMENT,1004.08,C1000000285,39939.67,38935.58,M2000000285,2904.6,3908.68,445,2,1,Funds transferred to a recipient with no previous transaction history.,0
+398,PAYMENT,2723.59,C1000000286,41013.93,38290.34,M2000000286,16867.28,19590.87,2190,0,0,Routine mobile money transaction to a known recipient.,0
+171,DEBIT,2469.39,C1000000287,61537.51,59068.11,M2000000287,496.19,2965.59,2248,3,0,Routine mobile money transaction to a known recipient.,0
+465,TRANSFER,217.87,C1000000288,48217.29,47999.43,M2000000288,13362.63,13580.5,2995,3,0,Routine mobile money transaction to a known recipient.,0
+391,PAYMENT,4880.31,C1000000289,39934.7,35054.39,M2000000289,9086.96,13967.27,1795,1,0,Routine mobile money transaction to a known recipient.,0
+528,CASH_IN,1473.61,C1000000290,38069.08,36595.47,M2000000290,18586.96,20060.57,122,2,0,Routine mobile money transaction to a known recipient.,0
+225,PAYMENT,3318.41,C1000000291,69180.11,65861.7,M2000000291,27348.16,30666.57,1062,2,0,Routine mobile money transaction to a known recipient.,0
+226,PAYMENT,1462.81,C1000000292,72462.87,71000.06,M2000000292,46868.92,48331.73,1172,2,0,Routine mobile money transaction to a known recipient.,0
+645,PAYMENT,3739.75,C1000000293,95990.03,92250.28,M2000000293,47136.22,50875.96,2608,3,0,Routine mobile money transaction to a known recipient.,0
+362,PAYMENT,3258.28,C1000000294,26411.22,23152.94,M2000000294,9791.65,13049.93,2677,0,0,Routine mobile money transaction to a known recipient.,0
+68,TRANSFER,4237.5,C1000000295,98257.07,94019.57,M2000000295,26363.26,30600.76,2644,2,0,Routine mobile money transaction to a known recipient.,0
+700,DEBIT,3373.91,C1000000296,92161.16,88787.24,M2000000296,14525.23,17899.14,580,2,0,Routine mobile money transaction to a known recipient.,0
+361,PAYMENT,312.54,C1000000297,93407.65,93095.11,M2000000297,24865.62,25178.16,775,0,1,Funds transferred to a recipient with no previous transaction history.,0
+277,TRANSFER,11042.37,C1000000298,27979.86,16937.49,M2000000298,25030.18,36072.55,50,5,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+734,TRANSFER,3108.33,C1000000299,56924.83,53816.49,M2000000299,21640.8,24749.13,2735,1,0,Routine mobile money transaction to a known recipient.,0
+331,PAYMENT,4321.17,C1000000300,69063.15,64741.98,M2000000300,6849.95,11171.12,2657,2,0,Routine mobile money transaction to a known recipient.,0
+560,PAYMENT,4270.39,C1000000301,23707.94,19437.56,M2000000301,47571.49,51841.88,1781,0,0,Routine mobile money transaction to a known recipient.,0
+311,DEBIT,4765.57,C1000000302,48601.53,43835.96,M2000000302,45969.37,50734.94,2583,2,0,Routine mobile money transaction to a known recipient.,0
+273,CASH_OUT,75.02,C1000000303,74551.65,74476.63,M2000000303,17752.05,17827.07,1503,2,0,Routine mobile money transaction to a known recipient.,0
+352,TRANSFER,2612.08,C1000000304,20358.79,17746.7,M2000000304,23845.01,26457.09,2587,3,0,Routine mobile money transaction to a known recipient.,0
+86,CASH_OUT,1167.88,C1000000305,58683.1,57515.23,M2000000305,38581.35,39749.22,1152,3,0,Routine mobile money transaction to a known recipient.,0
+728,PAYMENT,4178.69,C1000000306,26724.29,22545.61,M2000000306,31718.18,35896.87,1726,3,0,Routine mobile money transaction to a known recipient.,0
+451,PAYMENT,897.66,C1000000307,45726.69,44829.03,M2000000307,1458.49,2356.15,2593,1,0,Routine mobile money transaction to a known recipient.,0
+129,TRANSFER,12.21,C1000000308,99058.21,99046.0,M2000000308,47742.35,47754.56,2877,3,0,Routine mobile money transaction to a known recipient.,0
+603,CASH_IN,3807.43,C1000000309,92250.51,88443.08,M2000000309,47546.43,51353.86,1069,1,1,Funds transferred to a recipient with no previous transaction history.,0
+114,CASH_OUT,3113.98,C1000000310,59514.92,56400.94,M2000000310,20780.19,23894.17,774,3,0,Routine mobile money transaction to a known recipient.,0
+193,TRANSFER,4388.0,C1000000311,84782.54,80394.53,M2000000311,37588.61,41976.61,1517,1,1,Funds transferred to a recipient with no previous transaction history.,0
+661,CASH_OUT,4335.18,C1000000312,60254.12,55918.93,M2000000312,21830.71,26165.89,1862,3,0,Routine mobile money transaction to a known recipient.,0
+552,PAYMENT,3796.29,C1000000313,89938.96,86142.67,M2000000313,47322.83,51119.12,2540,2,1,Funds transferred to a recipient with no previous transaction history.,0
+553,DEBIT,3817.91,C1000000314,56728.05,52910.14,M2000000314,10223.04,14040.96,2928,2,0,Routine mobile money transaction to a known recipient.,0
+421,CASH_OUT,2973.07,C1000000315,39613.65,36640.58,M2000000315,14762.09,17735.16,1671,0,0,Routine mobile money transaction to a known recipient.,0
+4,PAYMENT,484.31,C1000000316,70893.72,70409.4,M2000000316,38556.14,39040.46,129,3,1,Funds transferred to a recipient with no previous transaction history.,0
+254,CASH_OUT,4380.66,C1000000317,45396.68,41016.02,M2000000317,1878.55,6259.21,2608,3,1,Funds transferred to a recipient with no previous transaction history.,0
+615,PAYMENT,2664.79,C1000000318,73697.19,71032.4,M2000000318,10028.01,12692.8,789,0,0,Routine mobile money transaction to a known recipient.,0
+38,CASH_OUT,1526.67,C1000000319,74287.76,72761.08,M2000000319,48342.27,49868.95,1628,1,0,Routine mobile money transaction to a known recipient.,0
+537,CASH_OUT,33828.6,C1000000320,62914.95,29086.34,M2000000320,44802.04,78630.64,41,10,0,Several transactions completed within one hour.,1
+22,CASH_OUT,1364.48,C1000000321,43546.36,42181.88,M2000000321,11024.42,12388.9,585,1,0,Routine mobile money transaction to a known recipient.,0
+443,DEBIT,2957.28,C1000000322,56727.21,53769.93,M2000000322,35466.04,38423.32,2890,2,0,Routine mobile money transaction to a known recipient.,0
+560,CASH_OUT,2592.81,C1000000323,50777.41,48184.6,M2000000323,18085.51,20678.32,1066,1,0,Routine mobile money transaction to a known recipient.,0
+88,CASH_OUT,3574.98,C1000000324,21348.48,17773.5,M2000000324,48621.0,52195.98,2890,0,0,Routine mobile money transaction to a known recipient.,0
+638,CASH_OUT,909.18,C1000000325,70986.57,70077.39,M2000000325,36449.05,37358.23,2004,2,0,Routine mobile money transaction to a known recipient.,0
+245,CASH_OUT,163.98,C1000000326,25272.37,25108.39,M2000000326,33257.31,33421.29,770,0,0,Routine mobile money transaction to a known recipient.,0
+474,TRANSFER,3508.84,C1000000327,94973.61,91464.78,M2000000327,24812.94,28321.78,1189,0,0,Routine mobile money transaction to a known recipient.,0
+488,CASH_OUT,3933.17,C1000000328,7393.37,3460.21,M2000000328,41949.87,45883.03,1241,0,0,Routine mobile money transaction to a known recipient.,0
+168,PAYMENT,3083.4,C1000000329,58103.16,55019.76,M2000000329,25054.39,28137.79,763,3,0,Routine mobile money transaction to a known recipient.,0
+483,CASH_IN,2528.93,C1000000330,22029.28,19500.35,M2000000330,40000.17,42529.1,2420,3,0,Routine mobile money transaction to a known recipient.,0
+376,TRANSFER,1141.37,C1000000331,34429.85,33288.48,M2000000331,14502.28,15643.65,1571,2,0,Routine mobile money transaction to a known recipient.,0
+595,PAYMENT,2512.56,C1000000332,93853.22,91340.66,M2000000332,42534.01,45046.58,929,3,0,Routine mobile money transaction to a known recipient.,0
+401,PAYMENT,1245.08,C1000000333,34143.78,32898.7,M2000000333,17647.93,18893.0,202,0,1,Funds transferred to a recipient with no previous transaction history.,0
+50,CASH_OUT,24374.31,C1000000334,28477.5,4103.19,M2000000334,17792.74,42167.05,28,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+141,DEBIT,3430.36,C1000000335,40522.5,37092.13,M2000000335,47222.43,50652.79,2334,1,1,Funds transferred to a recipient with no previous transaction history.,0
+404,PAYMENT,3670.1,C1000000336,79600.54,75930.44,M2000000336,30055.13,33725.23,304,2,0,Routine mobile money transaction to a known recipient.,0
+17,CASH_OUT,1388.83,C1000000337,11412.74,10023.91,M2000000337,25935.05,27323.88,2851,3,0,Routine mobile money transaction to a known recipient.,0
+731,CASH_IN,2743.45,C1000000338,23032.45,20289.01,M2000000338,29109.16,31852.61,1525,0,0,Routine mobile money transaction to a known recipient.,0
+586,PAYMENT,379.47,C1000000339,75315.33,74935.86,M2000000339,31535.02,31914.49,2524,0,0,Routine mobile money transaction to a known recipient.,0
+148,PAYMENT,728.27,C1000000340,11491.74,10763.47,M2000000340,21518.74,22247.01,308,1,1,Funds transferred to a recipient with no previous transaction history.,0
+719,PAYMENT,3122.01,C1000000341,6435.52,3313.51,M2000000341,48250.77,51372.78,2504,0,0,Routine mobile money transaction to a known recipient.,0
+413,PAYMENT,2258.93,C1000000342,30754.14,28495.22,M2000000342,29883.41,32142.34,649,2,0,Routine mobile money transaction to a known recipient.,0
+248,CASH_OUT,594.16,C1000000343,25243.08,24648.92,M2000000343,46952.85,47547.01,2098,2,0,Routine mobile money transaction to a known recipient.,0
+137,PAYMENT,3508.69,C1000000344,6462.51,2953.83,M2000000344,29146.3,32654.99,114,0,1,Funds transferred to a recipient with no previous transaction history.,0
+370,PAYMENT,4788.33,C1000000345,25393.45,20605.12,M2000000345,33249.73,38038.06,2183,3,0,Routine mobile money transaction to a known recipient.,0
+644,PAYMENT,1641.95,C1000000346,81682.99,80041.03,M2000000346,43065.98,44707.93,1869,2,0,Routine mobile money transaction to a known recipient.,0
+212,DEBIT,3620.0,C1000000347,65580.38,61960.38,M2000000347,12101.1,15721.11,1361,2,0,Routine mobile money transaction to a known recipient.,0
+366,TRANSFER,34429.73,C1000000348,6305.83,0.0,M2000000348,12418.81,46848.55,23,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+331,CASH_OUT,1245.32,C1000000349,74609.68,73364.36,M2000000349,30336.59,31581.91,2433,1,0,Routine mobile money transaction to a known recipient.,0
+319,PAYMENT,1867.28,C1000000350,41412.0,39544.72,M2000000350,24675.05,26542.33,1616,1,0,Routine mobile money transaction to a known recipient.,0
+691,PAYMENT,1009.41,C1000000351,75102.15,74092.75,M2000000351,26072.45,27081.86,2083,2,0,Routine mobile money transaction to a known recipient.,0
+694,PAYMENT,2143.2,C1000000352,36692.64,34549.44,M2000000352,43259.67,45402.87,2646,0,0,Routine mobile money transaction to a known recipient.,0
+742,CASH_OUT,6575.36,C1000000353,88003.68,81428.32,M2000000353,31897.71,38473.07,59,8,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+512,DEBIT,2218.3,C1000000354,44842.01,42623.71,M2000000354,25004.01,27222.31,1732,3,0,Routine mobile money transaction to a known recipient.,0
+207,DEBIT,119.35,C1000000355,10336.73,10217.38,M2000000355,24554.79,24674.13,2909,2,0,Routine mobile money transaction to a known recipient.,0
+645,CASH_OUT,3567.67,C1000000356,20151.76,16584.09,M2000000356,8023.13,11590.8,1867,1,0,Routine mobile money transaction to a known recipient.,0
+69,PAYMENT,4713.23,C1000000357,83516.37,78803.14,M2000000357,22310.06,27023.29,331,0,0,Routine mobile money transaction to a known recipient.,0
+52,CASH_IN,4623.56,C1000000358,29213.81,24590.25,M2000000358,37126.54,41750.1,2420,2,0,Routine mobile money transaction to a known recipient.,0
+177,TRANSFER,4142.3,C1000000359,79703.98,75561.68,M2000000359,31610.83,35753.13,1927,3,0,Routine mobile money transaction to a known recipient.,0
+547,PAYMENT,4706.19,C1000000360,42309.42,37603.23,M2000000360,27668.56,32374.75,2234,0,0,Routine mobile money transaction to a known recipient.,0
+414,CASH_OUT,2612.78,C1000000361,37754.23,35141.45,M2000000361,23092.17,25704.96,2398,0,0,Routine mobile money transaction to a known recipient.,0
+495,DEBIT,3056.63,C1000000362,22029.06,18972.43,M2000000362,34697.48,37754.11,1398,2,0,Routine mobile money transaction to a known recipient.,0
+289,PAYMENT,2153.75,C1000000363,79996.06,77842.31,M2000000363,14839.33,16993.08,686,1,0,Routine mobile money transaction to a known recipient.,0
+115,CASH_OUT,2076.86,C1000000364,16542.06,14465.2,M2000000364,31731.96,33808.83,2553,1,0,Routine mobile money transaction to a known recipient.,0
+147,TRANSFER,28365.11,C1000000365,10484.56,0.0,M2000000365,19551.64,47916.75,28,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+481,CASH_OUT,3749.46,C1000000366,44399.9,40650.45,M2000000366,37693.25,41442.71,1777,0,0,Routine mobile money transaction to a known recipient.,0
+93,PAYMENT,3485.18,C1000000367,52510.71,49025.53,M2000000367,20597.9,24083.09,2312,0,0,Routine mobile money transaction to a known recipient.,0
+282,PAYMENT,585.82,C1000000368,37034.62,36448.81,M2000000368,7142.1,7727.92,1546,0,0,Routine mobile money transaction to a known recipient.,0
+574,PAYMENT,580.29,C1000000369,53241.48,52661.2,M2000000369,20963.58,21543.87,394,1,0,Routine mobile money transaction to a known recipient.,0
+380,PAYMENT,354.54,C1000000370,64700.51,64345.97,M2000000370,34431.58,34786.12,1878,0,0,Routine mobile money transaction to a known recipient.,0
+425,TRANSFER,3659.27,C1000000371,49180.25,45520.98,M2000000371,43708.53,47367.8,1186,0,0,Routine mobile money transaction to a known recipient.,0
+139,PAYMENT,1674.81,C1000000372,82956.88,81282.08,M2000000372,20228.43,21903.24,1312,2,0,Routine mobile money transaction to a known recipient.,0
+534,CASH_IN,1945.25,C1000000373,24329.91,22384.66,M2000000373,3348.68,5293.93,1345,3,1,Funds transferred to a recipient with no previous transaction history.,0
+333,TRANSFER,13177.55,C1000000374,66590.21,53412.66,M2000000374,3705.27,16882.82,36,7,0,Several transactions completed within one hour.,1
+694,PAYMENT,2173.03,C1000000375,35510.4,33337.38,M2000000375,11005.57,13178.59,2073,1,0,Routine mobile money transaction to a known recipient.,0
+619,PAYMENT,3045.96,C1000000376,73660.09,70614.13,M2000000376,32836.47,35882.43,2711,3,0,Routine mobile money transaction to a known recipient.,0
+482,CASH_OUT,22065.19,C1000000377,40457.91,18392.72,M2000000377,31599.43,53664.63,2,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+480,PAYMENT,2746.61,C1000000378,57063.07,54316.46,M2000000378,26053.66,28800.27,2045,1,0,Routine mobile money transaction to a known recipient.,0
+265,PAYMENT,710.22,C1000000379,75514.05,74803.83,M2000000379,8494.05,9204.27,2622,3,0,Routine mobile money transaction to a known recipient.,0
+490,CASH_OUT,1959.87,C1000000380,61729.75,59769.89,M2000000380,32706.64,34666.51,2538,2,0,Routine mobile money transaction to a known recipient.,0
+616,PAYMENT,3165.63,C1000000381,72713.88,69548.25,M2000000381,19310.6,22476.23,2981,0,0,Routine mobile money transaction to a known recipient.,0
+207,CASH_OUT,1215.09,C1000000382,91244.66,90029.57,M2000000382,25352.98,26568.07,1044,1,0,Routine mobile money transaction to a known recipient.,0
+384,PAYMENT,2927.49,C1000000383,67653.52,64726.03,M2000000383,39812.07,42739.57,2533,2,0,Routine mobile money transaction to a known recipient.,0
+156,PAYMENT,2670.92,C1000000384,26378.98,23708.05,M2000000384,26436.22,29107.15,284,1,0,Routine mobile money transaction to a known recipient.,0
+207,PAYMENT,1399.5,C1000000385,10998.33,9598.82,M2000000385,38839.52,40239.03,1012,1,0,Routine mobile money transaction to a known recipient.,0
+540,PAYMENT,3806.65,C1000000386,71400.14,67593.49,M2000000386,18417.36,22224.01,927,1,0,Routine mobile money transaction to a known recipient.,0
+120,CASH_OUT,2325.31,C1000000387,89404.09,87078.78,M2000000387,41216.34,43541.66,2671,0,1,Funds transferred to a recipient with no previous transaction history.,0
+455,TRANSFER,3921.02,C1000000388,53849.1,49928.07,M2000000388,36811.44,40732.47,1330,2,0,Routine mobile money transaction to a known recipient.,0
+276,TRANSFER,4128.82,C1000000389,11389.31,7260.49,M2000000389,4745.9,8874.72,2468,0,0,Routine mobile money transaction to a known recipient.,0
+351,TRANSFER,4668.52,C1000000390,5543.27,874.75,M2000000390,23291.29,27959.81,1204,1,0,Routine mobile money transaction to a known recipient.,0
+508,TRANSFER,23503.62,C1000000391,85672.01,62168.39,M2000000391,20300.59,43804.21,35,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+695,PAYMENT,1167.77,C1000000392,64255.59,63087.82,M2000000392,38115.13,39282.9,255,3,1,Funds transferred to a recipient with no previous transaction history.,0
+68,PAYMENT,3101.44,C1000000393,43221.82,40120.39,M2000000393,19529.68,22631.12,604,0,0,Routine mobile money transaction to a known recipient.,0
+211,TRANSFER,3786.08,C1000000394,41976.89,38190.81,M2000000394,11443.77,15229.86,2820,0,0,Routine mobile money transaction to a known recipient.,0
+562,CASH_OUT,22060.74,C1000000395,25105.41,3044.67,M2000000395,49781.56,71842.3,55,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+567,PAYMENT,4024.03,C1000000396,48202.61,44178.59,M2000000396,33739.32,37763.34,2034,3,0,Routine mobile money transaction to a known recipient.,0
+182,TRANSFER,559.22,C1000000397,10167.12,9607.91,M2000000397,32212.84,32772.05,1188,0,0,Routine mobile money transaction to a known recipient.,0
+721,CASH_OUT,789.47,C1000000398,24395.82,23606.35,M2000000398,2117.11,2906.58,2976,2,0,Routine mobile money transaction to a known recipient.,0
+296,PAYMENT,856.94,C1000000399,21286.25,20429.3,M2000000399,22678.95,23535.89,523,2,0,Routine mobile money transaction to a known recipient.,0
+742,CASH_OUT,48241.41,C1000000400,43179.28,0.0,M2000000400,7684.55,55925.96,3,5,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+29,PAYMENT,402.0,C1000000401,61437.86,61035.86,M2000000401,35132.01,35534.01,1700,3,0,Routine mobile money transaction to a known recipient.,0
+519,DEBIT,431.98,C1000000402,88876.91,88444.93,M2000000402,32952.27,33384.25,729,2,0,Routine mobile money transaction to a known recipient.,0
+73,PAYMENT,4881.17,C1000000403,81006.98,76125.8,M2000000403,44229.16,49110.34,1041,0,0,Routine mobile money transaction to a known recipient.,0
+607,TRANSFER,159.83,C1000000404,97471.35,97311.52,M2000000404,23250.48,23410.31,1347,2,0,Routine mobile money transaction to a known recipient.,0
+350,PAYMENT,648.41,C1000000405,42616.35,41967.95,M2000000405,33465.43,34113.84,2517,2,1,Funds transferred to a recipient with no previous transaction history.,0
+358,CASH_OUT,2763.87,C1000000406,26789.75,24025.88,M2000000406,23455.36,26219.23,2059,1,0,Routine mobile money transaction to a known recipient.,0
+584,TRANSFER,383.36,C1000000407,98603.86,98220.51,M2000000407,8301.09,8684.45,872,2,1,Funds transferred to a recipient with no previous transaction history.,0
+650,TRANSFER,17526.58,C1000000408,25872.15,8345.56,M2000000408,1026.04,18552.62,11,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+223,CASH_OUT,1783.05,C1000000409,24998.16,23215.11,M2000000409,40451.18,42234.23,726,3,0,Routine mobile money transaction to a known recipient.,0
+11,PAYMENT,391.63,C1000000410,14365.38,13973.74,M2000000410,41465.71,41857.35,1969,2,0,Routine mobile money transaction to a known recipient.,0
+355,PAYMENT,4020.99,C1000000411,53023.33,49002.35,M2000000411,7203.94,11224.93,2590,1,0,Routine mobile money transaction to a known recipient.,0
+439,CASH_IN,879.47,C1000000412,98502.28,97622.8,M2000000412,19785.4,20664.87,1456,2,1,Funds transferred to a recipient with no previous transaction history.,0
+399,CASH_IN,2098.85,C1000000413,59557.32,57458.47,M2000000413,33360.62,35459.47,866,0,0,Routine mobile money transaction to a known recipient.,0
+218,CASH_OUT,234.36,C1000000414,77690.23,77455.87,M2000000414,47020.96,47255.32,1616,0,0,Routine mobile money transaction to a known recipient.,0
+327,CASH_OUT,2452.07,C1000000415,50902.18,48450.11,M2000000415,41911.52,44363.59,1833,3,0,Routine mobile money transaction to a known recipient.,0
+229,CASH_IN,4000.59,C1000000416,77432.46,73431.87,M2000000416,6300.1,10300.69,1552,2,0,Routine mobile money transaction to a known recipient.,0
+72,PAYMENT,3683.84,C1000000417,43263.7,39579.87,M2000000417,48511.77,52195.6,2325,2,0,Routine mobile money transaction to a known recipient.,0
+412,DEBIT,3311.72,C1000000418,22600.68,19288.96,M2000000418,13932.15,17243.87,2623,3,1,Funds transferred to a recipient with no previous transaction history.,0
+185,PAYMENT,2038.72,C1000000419,59778.33,57739.61,M2000000419,27938.3,29977.02,809,0,0,Routine mobile money transaction to a known recipient.,0
+349,CASH_OUT,16375.93,C1000000420,37060.63,20684.7,M2000000420,36473.19,52849.12,10,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+383,PAYMENT,883.86,C1000000421,54407.04,53523.17,M2000000421,26097.65,26981.51,1240,1,0,Routine mobile money transaction to a known recipient.,0
+481,CASH_OUT,13.26,C1000000422,64596.25,64582.99,M2000000422,37513.29,37526.55,2776,0,0,Routine mobile money transaction to a known recipient.,0
+315,PAYMENT,1005.53,C1000000423,94743.24,93737.71,M2000000423,30497.08,31502.61,1441,0,0,Routine mobile money transaction to a known recipient.,0
+722,CASH_OUT,4543.09,C1000000424,19676.76,15133.67,M2000000424,24363.27,28906.36,1610,0,0,Routine mobile money transaction to a known recipient.,0
+171,PAYMENT,3523.38,C1000000425,72271.57,68748.2,M2000000425,23784.39,27307.77,102,0,0,Routine mobile money transaction to a known recipient.,0
+714,TRANSFER,14200.18,C1000000426,63437.27,49237.09,M2000000426,45530.29,59730.46,55,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+1,CASH_OUT,10553.04,C1000000427,46626.97,36073.93,M2000000427,41959.02,52512.06,52,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+72,PAYMENT,3771.13,C1000000428,73836.84,70065.7,M2000000428,5579.65,9350.78,1378,3,0,Routine mobile money transaction to a known recipient.,0
+273,TRANSFER,3481.17,C1000000429,10274.88,6793.71,M2000000429,28423.24,31904.41,2244,1,0,Routine mobile money transaction to a known recipient.,0
+614,CASH_OUT,2786.72,C1000000430,93098.74,90312.03,M2000000430,18294.29,21081.01,1838,2,0,Routine mobile money transaction to a known recipient.,0
+149,CASH_IN,4136.02,C1000000431,27270.43,23134.41,M2000000431,17254.19,21390.21,911,0,1,Funds transferred to a recipient with no previous transaction history.,0
+28,TRANSFER,3342.66,C1000000432,63089.04,59746.38,M2000000432,33925.0,37267.66,1964,2,0,Routine mobile money transaction to a known recipient.,0
+105,PAYMENT,4736.34,C1000000433,48283.82,43547.48,M2000000433,33905.69,38642.03,2314,1,0,Routine mobile money transaction to a known recipient.,0
+210,CASH_OUT,2183.87,C1000000434,18514.25,16330.38,M2000000434,15658.16,17842.03,2220,2,0,Routine mobile money transaction to a known recipient.,0
+137,CASH_OUT,29345.13,C1000000435,48017.3,18672.17,M2000000435,9924.55,39269.68,76,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+250,CASH_OUT,3553.56,C1000000436,47437.88,43884.32,M2000000436,25075.9,28629.46,2609,0,0,Routine mobile money transaction to a known recipient.,0
+152,CASH_IN,309.88,C1000000437,30938.86,30628.98,M2000000437,8859.63,9169.51,1186,3,0,Routine mobile money transaction to a known recipient.,0
+282,PAYMENT,3787.67,C1000000438,25182.49,21394.82,M2000000438,33176.18,36963.85,2601,2,0,Routine mobile money transaction to a known recipient.,0
+368,PAYMENT,4282.1,C1000000439,33031.87,28749.77,M2000000439,14942.86,19224.96,523,2,0,Routine mobile money transaction to a known recipient.,0
+726,CASH_OUT,961.14,C1000000440,45845.97,44884.83,M2000000440,41547.46,42508.6,759,0,0,Routine mobile money transaction to a known recipient.,0
+302,CASH_OUT,2434.23,C1000000441,95240.47,92806.24,M2000000441,6854.47,9288.7,973,2,0,Routine mobile money transaction to a known recipient.,0
+91,PAYMENT,2922.19,C1000000442,25701.33,22779.14,M2000000442,758.84,3681.03,2207,3,0,Routine mobile money transaction to a known recipient.,0
+345,TRANSFER,4106.7,C1000000443,90346.71,86240.02,M2000000443,19975.94,24082.63,2863,3,0,Routine mobile money transaction to a known recipient.,0
+549,TRANSFER,422.84,C1000000444,14380.03,13957.19,M2000000444,3783.06,4205.9,292,0,0,Routine mobile money transaction to a known recipient.,0
+30,CASH_IN,4903.04,C1000000445,75192.33,70289.3,M2000000445,1622.17,6525.21,674,1,0,Routine mobile money transaction to a known recipient.,0
+438,TRANSFER,1123.08,C1000000446,33153.97,32030.89,M2000000446,46915.79,48038.87,1715,3,0,Routine mobile money transaction to a known recipient.,0
+543,DEBIT,3969.92,C1000000447,27806.72,23836.8,M2000000447,7215.46,11185.38,704,0,0,Routine mobile money transaction to a known recipient.,0
+191,CASH_IN,3463.14,C1000000448,63327.18,59864.04,M2000000448,12642.91,16106.04,1552,0,0,Routine mobile money transaction to a known recipient.,0
+702,PAYMENT,4489.74,C1000000449,90109.0,85619.26,M2000000449,39696.47,44186.21,1448,1,0,Routine mobile money transaction to a known recipient.,0
+163,PAYMENT,1647.62,C1000000450,49335.85,47688.23,M2000000450,24106.6,25754.22,2739,1,0,Routine mobile money transaction to a known recipient.,0
+675,CASH_OUT,1911.15,C1000000451,79243.04,77331.89,M2000000451,13787.87,15699.02,744,2,0,Routine mobile money transaction to a known recipient.,0
+532,CASH_IN,3399.2,C1000000452,62159.81,58760.6,M2000000452,46855.45,50254.65,2707,0,0,Routine mobile money transaction to a known recipient.,0
+384,CASH_OUT,3274.26,C1000000453,93169.67,89895.42,M2000000453,42243.12,45517.38,843,0,0,Routine mobile money transaction to a known recipient.,0
+612,CASH_OUT,2566.38,C1000000454,70866.84,68300.46,M2000000454,32411.79,34978.17,664,3,0,Routine mobile money transaction to a known recipient.,0
+50,PAYMENT,4701.51,C1000000455,46626.79,41925.27,M2000000455,44963.02,49664.53,2181,0,0,Routine mobile money transaction to a known recipient.,0
+187,CASH_IN,1780.94,C1000000456,11660.27,9879.33,M2000000456,19762.97,21543.91,2963,0,0,Routine mobile money transaction to a known recipient.,0
+136,CASH_IN,4537.17,C1000000457,54236.24,49699.06,M2000000457,35505.74,40042.91,1501,3,0,Routine mobile money transaction to a known recipient.,0
+371,PAYMENT,3660.12,C1000000458,89187.27,85527.15,M2000000458,46715.21,50375.32,2338,1,0,Routine mobile money transaction to a known recipient.,0
+423,DEBIT,1589.77,C1000000459,9089.98,7500.21,M2000000459,39048.19,40637.96,2935,1,0,Routine mobile money transaction to a known recipient.,0
+494,CASH_OUT,42101.22,C1000000460,56328.17,14226.95,M2000000460,42233.3,84334.51,45,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+457,CASH_IN,3842.96,C1000000461,28702.79,24859.83,M2000000461,27373.57,31216.53,2143,1,0,Routine mobile money transaction to a known recipient.,0
+401,CASH_OUT,2869.48,C1000000462,30839.87,27970.39,M2000000462,318.95,3188.43,2761,2,0,Routine mobile money transaction to a known recipient.,0
+291,PAYMENT,1628.49,C1000000463,86433.21,84804.72,M2000000463,41021.34,42649.83,2986,0,0,Routine mobile money transaction to a known recipient.,0
+316,TRANSFER,2007.06,C1000000464,99081.57,97074.51,M2000000464,1288.48,3295.54,1993,0,0,Routine mobile money transaction to a known recipient.,0
+125,CASH_OUT,2303.66,C1000000465,23819.07,21515.42,M2000000465,3284.61,5588.26,1643,0,1,Funds transferred to a recipient with no previous transaction history.,0
+368,CASH_OUT,1543.01,C1000000466,20221.43,18678.42,M2000000466,8546.82,10089.83,1369,0,0,Routine mobile money transaction to a known recipient.,0
+334,DEBIT,3988.08,C1000000467,14523.33,10535.25,M2000000467,829.62,4817.71,1106,1,0,Routine mobile money transaction to a known recipient.,0
+503,CASH_OUT,1684.76,C1000000468,83864.34,82179.58,M2000000468,47412.58,49097.34,1891,2,0,Routine mobile money transaction to a known recipient.,0
+241,CASH_OUT,1406.66,C1000000469,93057.05,91650.39,M2000000469,10684.91,12091.57,2395,1,0,Routine mobile money transaction to a known recipient.,0
+239,CASH_IN,4291.2,C1000000470,79253.47,74962.27,M2000000470,15685.33,19976.52,276,1,0,Routine mobile money transaction to a known recipient.,0
+283,TRANSFER,31475.85,C1000000471,56698.87,25223.02,M2000000471,13761.96,45237.81,77,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+141,PAYMENT,3759.75,C1000000472,23472.53,19712.78,M2000000472,4659.81,8419.56,2840,1,0,Routine mobile money transaction to a known recipient.,0
+630,CASH_OUT,41254.2,C1000000473,13321.17,0.0,M2000000473,4495.81,45750.01,81,8,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+124,CASH_OUT,4354.74,C1000000474,76484.49,72129.76,M2000000474,2564.69,6919.43,1015,1,0,Routine mobile money transaction to a known recipient.,0
+64,PAYMENT,3640.37,C1000000475,20329.9,16689.53,M2000000475,28599.79,32240.16,317,3,0,Routine mobile money transaction to a known recipient.,0
+224,CASH_OUT,4554.91,C1000000476,37923.08,33368.18,M2000000476,20385.79,24940.69,374,1,1,Funds transferred to a recipient with no previous transaction history.,0
+221,PAYMENT,292.84,C1000000477,23376.36,23083.52,M2000000477,32075.22,32368.06,134,1,0,Routine mobile money transaction to a known recipient.,0
+116,CASH_OUT,1693.18,C1000000478,15558.03,13864.85,M2000000478,32405.25,34098.43,1480,2,0,Routine mobile money transaction to a known recipient.,0
+638,PAYMENT,4132.06,C1000000479,42714.26,38582.19,M2000000479,7815.85,11947.91,1122,1,0,Routine mobile money transaction to a known recipient.,0
+607,PAYMENT,419.3,C1000000480,7852.03,7432.73,M2000000480,22226.41,22645.71,1949,1,0,Routine mobile money transaction to a known recipient.,0
+607,CASH_OUT,48977.6,C1000000481,53172.83,4195.23,M2000000481,31895.09,80872.69,31,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+16,TRANSFER,32872.55,C1000000482,68209.69,35337.15,M2000000482,25035.55,57908.09,10,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+306,CASH_OUT,4672.82,C1000000483,79054.09,74381.27,M2000000483,810.02,5482.84,2266,0,1,Funds transferred to a recipient with no previous transaction history.,0
+386,CASH_OUT,2360.04,C1000000484,24980.26,22620.22,M2000000484,38268.17,40628.21,1461,2,0,Routine mobile money transaction to a known recipient.,0
+195,TRANSFER,28023.74,C1000000485,13860.79,0.0,M2000000485,48191.16,76214.89,19,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+596,TRANSFER,35441.77,C1000000486,5513.47,0.0,M2000000486,67.31,35509.08,54,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+374,CASH_OUT,3845.22,C1000000487,35762.86,31917.64,M2000000487,33057.03,36902.25,867,3,0,Routine mobile money transaction to a known recipient.,0
+336,CASH_OUT,309.12,C1000000488,71631.41,71322.3,M2000000488,5672.04,5981.16,1350,3,0,Routine mobile money transaction to a known recipient.,0
+505,CASH_OUT,2397.86,C1000000489,7645.17,5247.31,M2000000489,31136.61,33534.47,2149,3,0,Routine mobile money transaction to a known recipient.,0
+386,CASH_OUT,148.98,C1000000490,57073.79,56924.81,M2000000490,8732.36,8881.34,149,2,0,Routine mobile money transaction to a known recipient.,0
+622,PAYMENT,4826.86,C1000000491,20760.6,15933.74,M2000000491,1234.21,6061.07,616,3,0,Routine mobile money transaction to a known recipient.,0
+685,CASH_IN,3008.55,C1000000492,19315.31,16306.76,M2000000492,42579.72,45588.27,763,3,0,Routine mobile money transaction to a known recipient.,0
+164,CASH_OUT,2632.1,C1000000493,80258.16,77626.07,M2000000493,33818.05,36450.15,2985,3,0,Routine mobile money transaction to a known recipient.,0
+661,PAYMENT,2910.17,C1000000494,12758.39,9848.23,M2000000494,46214.35,49124.52,752,2,1,Funds transferred to a recipient with no previous transaction history.,0
+142,PAYMENT,2971.37,C1000000495,35735.39,32764.02,M2000000495,33252.8,36224.17,2104,3,1,Funds transferred to a recipient with no previous transaction history.,0
+109,CASH_IN,640.09,C1000000496,92247.77,91607.67,M2000000496,32489.4,33129.5,1669,1,0,Routine mobile money transaction to a known recipient.,0
+355,TRANSFER,3228.07,C1000000497,89664.01,86435.94,M2000000497,681.7,3909.77,2905,2,0,Routine mobile money transaction to a known recipient.,0
+645,DEBIT,1279.86,C1000000498,89968.42,88688.56,M2000000498,41180.32,42460.18,2327,3,0,Routine mobile money transaction to a known recipient.,0
+641,PAYMENT,434.43,C1000000499,26444.13,26009.7,M2000000499,19494.99,19929.42,2075,3,0,Routine mobile money transaction to a known recipient.,0
+528,CASH_OUT,492.26,C1000000500,43448.88,42956.62,M2000000500,4382.49,4874.75,2048,3,0,Routine mobile money transaction to a known recipient.,0
+326,TRANSFER,2917.75,C1000000501,34045.68,31127.93,M2000000501,20135.19,23052.93,2330,0,0,Routine mobile money transaction to a known recipient.,0
+621,PAYMENT,3476.32,C1000000502,59956.79,56480.47,M2000000502,34671.11,38147.43,2268,0,0,Routine mobile money transaction to a known recipient.,0
+188,CASH_OUT,4022.44,C1000000503,13787.54,9765.1,M2000000503,39017.39,43039.83,332,1,0,Routine mobile money transaction to a known recipient.,0
+200,PAYMENT,1544.57,C1000000504,27091.43,25546.85,M2000000504,11301.66,12846.23,2248,1,0,Routine mobile money transaction to a known recipient.,0
+211,TRANSFER,549.14,C1000000505,56430.57,55881.43,M2000000505,4301.61,4850.75,1139,0,0,Routine mobile money transaction to a known recipient.,0
+523,PAYMENT,4877.61,C1000000506,9568.77,4691.16,M2000000506,14783.25,19660.86,1320,1,0,Routine mobile money transaction to a known recipient.,0
+577,CASH_IN,2495.67,C1000000507,34238.24,31742.57,M2000000507,30681.9,33177.56,1561,3,0,Routine mobile money transaction to a known recipient.,0
+324,TRANSFER,2728.41,C1000000508,12090.65,9362.24,M2000000508,45386.77,48115.19,2189,3,0,Routine mobile money transaction to a known recipient.,0
+600,CASH_OUT,3511.67,C1000000509,91577.22,88065.55,M2000000509,1046.71,4558.38,1991,2,0,Routine mobile money transaction to a known recipient.,0
+480,TRANSFER,4876.15,C1000000510,96822.01,91945.87,M2000000510,31405.98,36282.12,470,0,0,Routine mobile money transaction to a known recipient.,0
+540,PAYMENT,2276.38,C1000000511,28833.51,26557.14,M2000000511,6022.37,8298.74,2660,0,0,Routine mobile money transaction to a known recipient.,0
+547,PAYMENT,1734.67,C1000000512,12288.67,10554.0,M2000000512,8302.63,10037.29,1010,2,1,Funds transferred to a recipient with no previous transaction history.,0
+217,TRANSFER,49898.72,C1000000513,43066.9,0.0,M2000000513,5757.31,55656.03,80,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+87,DEBIT,1942.5,C1000000514,66582.18,64639.68,M2000000514,3072.31,5014.81,1672,1,0,Routine mobile money transaction to a known recipient.,0
+496,DEBIT,3655.16,C1000000515,22149.23,18494.07,M2000000515,13123.53,16778.69,1962,0,0,Routine mobile money transaction to a known recipient.,0
+644,PAYMENT,2013.29,C1000000516,42215.53,40202.24,M2000000516,8133.04,10146.34,909,3,0,Routine mobile money transaction to a known recipient.,0
+292,CASH_OUT,302.24,C1000000517,14366.45,14064.21,M2000000517,5823.89,6126.13,2208,0,0,Routine mobile money transaction to a known recipient.,0
+528,PAYMENT,405.61,C1000000518,42649.7,42244.09,M2000000518,14816.29,15221.9,1396,0,0,Routine mobile money transaction to a known recipient.,0
+39,TRANSFER,44147.2,C1000000519,54748.02,10600.82,M2000000519,15956.17,60103.38,31,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+90,PAYMENT,1011.85,C1000000520,91999.88,90988.04,M2000000520,17989.7,19001.55,1391,3,0,Routine mobile money transaction to a known recipient.,0
+582,CASH_OUT,4704.99,C1000000521,97239.32,92534.33,M2000000521,8857.68,13562.67,346,1,0,Routine mobile money transaction to a known recipient.,0
+33,PAYMENT,4010.4,C1000000522,99585.59,95575.19,M2000000522,524.68,4535.09,108,2,0,Routine mobile money transaction to a known recipient.,0
+541,CASH_IN,3931.77,C1000000523,88018.12,84086.35,M2000000523,645.36,4577.13,951,0,1,Funds transferred to a recipient with no previous transaction history.,0
+259,CASH_OUT,669.58,C1000000524,41190.43,40520.85,M2000000524,2728.27,3397.85,360,2,0,Routine mobile money transaction to a known recipient.,0
+523,CASH_OUT,2302.06,C1000000525,84360.39,82058.33,M2000000525,9844.39,12146.46,511,0,0,Routine mobile money transaction to a known recipient.,0
+134,PAYMENT,2944.12,C1000000526,57695.27,54751.15,M2000000526,41296.62,44240.74,970,3,0,Routine mobile money transaction to a known recipient.,0
+220,PAYMENT,2232.48,C1000000527,56405.81,54173.33,M2000000527,30254.48,32486.95,1680,2,0,Routine mobile money transaction to a known recipient.,0
+53,CASH_IN,2396.89,C1000000528,83361.11,80964.21,M2000000528,39387.11,41784.0,1043,3,0,Routine mobile money transaction to a known recipient.,0
+339,TRANSFER,15204.77,C1000000529,46974.2,31769.43,M2000000529,8168.34,23373.11,39,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+67,PAYMENT,1228.37,C1000000530,86206.55,84978.18,M2000000530,47620.77,48849.13,124,2,1,Funds transferred to a recipient with no previous transaction history.,0
+16,TRANSFER,42761.6,C1000000531,10893.93,0.0,M2000000531,3557.78,46319.38,84,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+226,PAYMENT,4391.39,C1000000532,92166.59,87775.2,M2000000532,38890.56,43281.95,2471,0,0,Routine mobile money transaction to a known recipient.,0
+369,CASH_OUT,2710.94,C1000000533,94867.23,92156.3,M2000000533,42108.27,44819.21,2110,1,0,Routine mobile money transaction to a known recipient.,0
+171,CASH_IN,857.74,C1000000534,69653.03,68795.29,M2000000534,8303.74,9161.48,1813,3,1,Funds transferred to a recipient with no previous transaction history.,0
+444,PAYMENT,3646.64,C1000000535,57699.52,54052.88,M2000000535,3837.9,7484.55,1643,2,0,Routine mobile money transaction to a known recipient.,0
+732,CASH_OUT,286.53,C1000000536,44299.47,44012.95,M2000000536,32648.65,32935.17,1169,2,0,Routine mobile money transaction to a known recipient.,0
+606,TRANSFER,12968.7,C1000000537,74222.35,61253.65,M2000000537,15768.19,28736.89,67,9,0,Several transactions completed within one hour.,1
+370,PAYMENT,855.83,C1000000538,24739.42,23883.6,M2000000538,29384.85,30240.68,237,2,0,Routine mobile money transaction to a known recipient.,0
+309,CASH_OUT,3910.35,C1000000539,79330.45,75420.11,M2000000539,49625.73,53536.08,1227,2,0,Routine mobile money transaction to a known recipient.,0
+726,PAYMENT,4808.46,C1000000540,64918.16,60109.69,M2000000540,36984.14,41792.61,2694,0,0,Routine mobile money transaction to a known recipient.,0
+540,CASH_OUT,3997.8,C1000000541,44901.05,40903.25,M2000000541,28917.99,32915.79,1963,3,0,Routine mobile money transaction to a known recipient.,0
+592,PAYMENT,4333.45,C1000000542,18298.8,13965.35,M2000000542,20790.93,25124.38,1290,2,0,Routine mobile money transaction to a known recipient.,0
+685,PAYMENT,3096.87,C1000000543,65116.25,62019.38,M2000000543,38446.0,41542.87,1109,3,0,Routine mobile money transaction to a known recipient.,0
+646,CASH_IN,802.1,C1000000544,17119.17,16317.07,M2000000544,20454.26,21256.35,2351,3,0,Routine mobile money transaction to a known recipient.,0
+225,DEBIT,3349.4,C1000000545,61409.16,58059.76,M2000000545,28779.67,32129.07,1008,0,0,Routine mobile money transaction to a known recipient.,0
+435,PAYMENT,1002.08,C1000000546,11569.59,10567.51,M2000000546,41374.94,42377.02,1972,1,0,Routine mobile money transaction to a known recipient.,0
+533,DEBIT,3903.26,C1000000547,71020.55,67117.29,M2000000547,28369.55,32272.81,2477,2,0,Routine mobile money transaction to a known recipient.,0
+401,PAYMENT,3054.44,C1000000548,29826.64,26772.2,M2000000548,20954.97,24009.41,1702,3,0,Routine mobile money transaction to a known recipient.,0
+75,PAYMENT,921.93,C1000000549,91261.43,90339.51,M2000000549,12128.91,13050.84,147,1,1,Funds transferred to a recipient with no previous transaction history.,0
+241,PAYMENT,4707.96,C1000000550,13685.09,8977.13,M2000000550,31284.1,35992.05,1616,0,0,Routine mobile money transaction to a known recipient.,0
+126,DEBIT,635.62,C1000000551,31175.97,30540.35,M2000000551,24726.06,25361.68,1148,3,0,Routine mobile money transaction to a known recipient.,0
+499,PAYMENT,4454.39,C1000000552,45818.97,41364.58,M2000000552,37493.0,41947.38,1851,2,0,Routine mobile money transaction to a known recipient.,0
+45,TRANSFER,19733.94,C1000000553,28451.42,8717.47,M2000000553,15320.77,35054.72,34,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+542,PAYMENT,2138.23,C1000000554,13339.88,11201.65,M2000000554,8591.47,10729.71,1977,2,0,Routine mobile money transaction to a known recipient.,0
+168,PAYMENT,2899.1,C1000000555,62459.75,59560.65,M2000000555,19372.56,22271.66,2737,0,0,Routine mobile money transaction to a known recipient.,0
+247,PAYMENT,3995.29,C1000000556,19609.45,15614.16,M2000000556,44308.56,48303.86,1501,2,0,Routine mobile money transaction to a known recipient.,0
+189,PAYMENT,4040.51,C1000000557,6799.81,2759.3,M2000000557,36795.9,40836.41,712,0,0,Routine mobile money transaction to a known recipient.,0
+485,TRANSFER,44588.86,C1000000558,18074.82,0.0,M2000000558,46.47,44635.33,63,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+308,CASH_IN,4296.97,C1000000559,27711.31,23414.34,M2000000559,37902.02,42198.99,465,0,0,Routine mobile money transaction to a known recipient.,0
+669,PAYMENT,3405.59,C1000000560,81356.75,77951.15,M2000000560,4186.25,7591.84,661,3,0,Routine mobile money transaction to a known recipient.,0
+493,CASH_OUT,3911.64,C1000000561,36213.02,32301.39,M2000000561,2723.3,6634.94,824,1,0,Routine mobile money transaction to a known recipient.,0
+587,PAYMENT,3649.26,C1000000562,39861.33,36212.08,M2000000562,7361.35,11010.61,821,1,0,Routine mobile money transaction to a known recipient.,0
+144,PAYMENT,3728.62,C1000000563,30570.35,26841.73,M2000000563,9931.58,13660.2,1068,3,0,Routine mobile money transaction to a known recipient.,0
+612,PAYMENT,4127.8,C1000000564,85381.8,81254.0,M2000000564,9140.67,13268.47,306,2,0,Routine mobile money transaction to a known recipient.,0
+592,DEBIT,1702.81,C1000000565,82177.12,80474.31,M2000000565,4120.3,5823.11,1257,3,0,Routine mobile money transaction to a known recipient.,0
+518,PAYMENT,4378.69,C1000000566,79582.95,75204.26,M2000000566,13684.92,18063.61,2310,2,0,Routine mobile money transaction to a known recipient.,0
+538,PAYMENT,4725.67,C1000000567,52555.04,47829.37,M2000000567,32286.25,37011.92,2422,2,0,Routine mobile money transaction to a known recipient.,0
+688,CASH_OUT,1537.18,C1000000568,5488.26,3951.09,M2000000568,22270.48,23807.65,1397,1,0,Routine mobile money transaction to a known recipient.,0
+327,CASH_OUT,3314.95,C1000000569,32496.89,29181.94,M2000000569,39160.77,42475.72,916,3,0,Routine mobile money transaction to a known recipient.,0
+237,CASH_IN,3528.15,C1000000570,28969.9,25441.75,M2000000570,43652.16,47180.31,280,1,1,Funds transferred to a recipient with no previous transaction history.,0
+298,CASH_IN,3590.15,C1000000571,41422.73,37832.58,M2000000571,8413.93,12004.08,1844,2,0,Routine mobile money transaction to a known recipient.,0
+389,PAYMENT,954.09,C1000000572,62409.73,61455.65,M2000000572,23044.92,23999.0,1597,2,0,Routine mobile money transaction to a known recipient.,0
+317,CASH_OUT,46962.0,C1000000573,49535.04,2573.04,M2000000573,35281.77,82243.77,47,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+335,DEBIT,4397.6,C1000000574,43738.91,39341.31,M2000000574,44319.02,48716.62,1137,1,1,Funds transferred to a recipient with no previous transaction history.,0
+361,CASH_IN,1755.48,C1000000575,71042.81,69287.33,M2000000575,31481.42,33236.9,651,3,0,Routine mobile money transaction to a known recipient.,0
+546,CASH_IN,4888.17,C1000000576,91593.9,86705.73,M2000000576,11075.86,15964.04,1814,1,1,Funds transferred to a recipient with no previous transaction history.,0
+704,DEBIT,1792.39,C1000000577,46863.16,45070.77,M2000000577,43995.73,45788.12,978,1,0,Routine mobile money transaction to a known recipient.,0
+568,PAYMENT,700.47,C1000000578,11969.59,11269.11,M2000000578,33157.31,33857.79,481,1,0,Routine mobile money transaction to a known recipient.,0
+625,PAYMENT,2345.22,C1000000579,82924.07,80578.84,M2000000579,32437.36,34782.58,846,0,0,Routine mobile money transaction to a known recipient.,0
+593,CASH_IN,1391.58,C1000000580,67775.86,66384.28,M2000000580,37318.14,38709.73,2640,0,0,Routine mobile money transaction to a known recipient.,0
+709,CASH_OUT,24586.8,C1000000581,10199.61,0.0,M2000000581,10212.11,34798.91,20,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+422,TRANSFER,535.97,C1000000582,75517.76,74981.79,M2000000582,8390.73,8926.7,2749,1,0,Routine mobile money transaction to a known recipient.,0
+125,PAYMENT,4382.2,C1000000583,72028.46,67646.26,M2000000583,15385.14,19767.34,2464,0,0,Routine mobile money transaction to a known recipient.,0
+582,CASH_OUT,1880.38,C1000000584,15507.34,13626.97,M2000000584,1779.51,3659.89,1657,1,0,Routine mobile money transaction to a known recipient.,0
+694,CASH_IN,1170.86,C1000000585,64343.08,63172.22,M2000000585,4058.21,5229.07,1995,3,0,Routine mobile money transaction to a known recipient.,0
+499,CASH_OUT,2226.48,C1000000586,86837.34,84610.86,M2000000586,43301.78,45528.26,384,0,0,Routine mobile money transaction to a known recipient.,0
+470,CASH_IN,2679.48,C1000000587,98755.11,96075.63,M2000000587,37728.47,40407.95,1948,1,0,Routine mobile money transaction to a known recipient.,0
+521,CASH_OUT,44892.61,C1000000588,30372.13,0.0,M2000000588,26733.05,71625.66,49,6,0,Several transactions completed within one hour.,1
+65,CASH_IN,2023.37,C1000000589,83614.75,81591.38,M2000000589,29.9,2053.27,2828,3,1,Funds transferred to a recipient with no previous transaction history.,0
+611,TRANSFER,693.73,C1000000590,45674.74,44981.01,M2000000590,3071.26,3764.99,1497,2,1,Funds transferred to a recipient with no previous transaction history.,0
+543,DEBIT,2198.85,C1000000591,75053.94,72855.09,M2000000591,26852.07,29050.92,548,0,0,Routine mobile money transaction to a known recipient.,0
+440,CASH_OUT,3547.41,C1000000592,69031.67,65484.26,M2000000592,42215.74,45763.15,211,1,0,Routine mobile money transaction to a known recipient.,0
+477,CASH_IN,3178.18,C1000000593,77284.17,74105.98,M2000000593,2136.98,5315.16,2706,2,1,Funds transferred to a recipient with no previous transaction history.,0
+54,CASH_IN,867.66,C1000000594,18205.21,17337.55,M2000000594,22003.55,22871.22,986,0,0,Routine mobile money transaction to a known recipient.,0
+535,CASH_IN,2563.78,C1000000595,91374.2,88810.42,M2000000595,40981.24,43545.03,154,3,0,Routine mobile money transaction to a known recipient.,0
+16,TRANSFER,3033.57,C1000000596,95489.1,92455.52,M2000000596,37726.85,40760.42,2245,1,0,Routine mobile money transaction to a known recipient.,0
+340,CASH_OUT,3459.32,C1000000597,52817.79,49358.47,M2000000597,39822.03,43281.35,1123,0,0,Routine mobile money transaction to a known recipient.,0
+410,PAYMENT,599.93,C1000000598,44284.07,43684.14,M2000000598,1990.57,2590.5,1311,1,0,Routine mobile money transaction to a known recipient.,0
+219,CASH_OUT,1311.98,C1000000599,71461.67,70149.69,M2000000599,42646.32,43958.3,116,2,0,Routine mobile money transaction to a known recipient.,0
+334,CASH_OUT,11353.96,C1000000600,98219.47,86865.51,M2000000600,19080.82,30434.78,55,11,0,Several transactions completed within one hour.,1
+583,PAYMENT,3842.17,C1000000601,47776.84,43934.67,M2000000601,26555.47,30397.65,2716,1,0,Routine mobile money transaction to a known recipient.,0
+736,TRANSFER,3130.91,C1000000602,36804.96,33674.05,M2000000602,15685.16,18816.07,2731,0,0,Routine mobile money transaction to a known recipient.,0
+74,TRANSFER,3099.65,C1000000603,41301.73,38202.08,M2000000603,6613.44,9713.08,315,0,0,Routine mobile money transaction to a known recipient.,0
+574,TRANSFER,3292.25,C1000000604,60718.62,57426.37,M2000000604,26304.13,29596.38,1932,3,0,Routine mobile money transaction to a known recipient.,0
+13,PAYMENT,1028.4,C1000000605,40931.33,39902.93,M2000000605,25864.67,26893.07,2324,1,0,Routine mobile money transaction to a known recipient.,0
+427,CASH_OUT,3422.51,C1000000606,10295.38,6872.87,M2000000606,30490.64,33913.15,2584,2,0,Routine mobile money transaction to a known recipient.,0
+130,CASH_IN,1018.73,C1000000607,56677.45,55658.72,M2000000607,11579.95,12598.68,433,3,1,Funds transferred to a recipient with no previous transaction history.,0
+715,DEBIT,1235.3,C1000000608,59188.9,57953.6,M2000000608,29078.21,30313.51,2973,0,0,Routine mobile money transaction to a known recipient.,0
+724,CASH_OUT,2224.42,C1000000609,88278.31,86053.89,M2000000609,36443.49,38667.91,1014,0,0,Routine mobile money transaction to a known recipient.,0
+404,TRANSFER,1645.91,C1000000610,37188.23,35542.32,M2000000610,47603.12,49249.03,2210,0,0,Routine mobile money transaction to a known recipient.,0
+531,PAYMENT,2899.04,C1000000611,49178.45,46279.41,M2000000611,11348.93,14247.96,2402,2,0,Routine mobile money transaction to a known recipient.,0
+131,CASH_IN,2442.05,C1000000612,64302.87,61860.82,M2000000612,41469.26,43911.31,1267,3,0,Routine mobile money transaction to a known recipient.,0
+49,DEBIT,4548.65,C1000000613,82121.64,77572.99,M2000000613,17092.45,21641.1,362,3,0,Routine mobile money transaction to a known recipient.,0
+408,PAYMENT,1822.64,C1000000614,64204.99,62382.34,M2000000614,37081.36,38904.01,1421,1,0,Routine mobile money transaction to a known recipient.,0
+157,PAYMENT,1981.32,C1000000615,69006.84,67025.53,M2000000615,22517.52,24498.84,2698,1,1,Funds transferred to a recipient with no previous transaction history.,0
+334,PAYMENT,3099.83,C1000000616,25816.98,22717.15,M2000000616,5642.16,8741.99,237,0,0,Routine mobile money transaction to a known recipient.,0
+459,CASH_OUT,3745.56,C1000000617,96890.76,93145.21,M2000000617,35756.25,39501.81,390,2,0,Routine mobile money transaction to a known recipient.,0
+610,PAYMENT,4029.96,C1000000618,55885.28,51855.32,M2000000618,30914.54,34944.5,1674,3,0,Routine mobile money transaction to a known recipient.,0
+205,TRANSFER,27993.68,C1000000619,7098.16,0.0,M2000000619,17898.06,45891.74,48,5,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+268,PAYMENT,4197.11,C1000000620,74171.06,69973.95,M2000000620,30012.57,34209.68,1493,3,0,Routine mobile money transaction to a known recipient.,0
+192,PAYMENT,4279.2,C1000000621,93988.83,89709.63,M2000000621,25783.83,30063.03,167,1,0,Routine mobile money transaction to a known recipient.,0
+480,CASH_OUT,549.69,C1000000622,35953.34,35403.64,M2000000622,9586.81,10136.5,269,1,0,Routine mobile money transaction to a known recipient.,0
+143,TRANSFER,1706.62,C1000000623,38828.84,37122.22,M2000000623,34019.22,35725.84,2702,3,1,Funds transferred to a recipient with no previous transaction history.,0
+529,TRANSFER,12447.49,C1000000624,65355.72,52908.23,M2000000624,9824.35,22271.84,23,4,0,Several transactions completed within one hour.,1
+631,PAYMENT,3742.6,C1000000625,93216.7,89474.1,M2000000625,36937.18,40679.78,978,3,0,Routine mobile money transaction to a known recipient.,0
+634,CASH_OUT,37366.03,C1000000626,29595.91,0.0,M2000000626,2641.33,40007.37,12,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+106,CASH_IN,3961.54,C1000000627,62055.4,58093.87,M2000000627,8312.77,12274.3,972,2,0,Routine mobile money transaction to a known recipient.,0
+392,PAYMENT,4492.79,C1000000628,16534.42,12041.62,M2000000628,36056.62,40549.41,2987,1,0,Routine mobile money transaction to a known recipient.,0
+740,CASH_OUT,2441.19,C1000000629,31565.45,29124.26,M2000000629,6818.52,9259.7,2789,3,0,Routine mobile money transaction to a known recipient.,0
+438,CASH_OUT,4027.82,C1000000630,46443.37,42415.55,M2000000630,32915.37,36943.19,1121,1,0,Routine mobile money transaction to a known recipient.,0
+129,PAYMENT,4027.53,C1000000631,89873.45,85845.92,M2000000631,19391.71,23419.25,2373,2,0,Routine mobile money transaction to a known recipient.,0
+657,PAYMENT,4183.71,C1000000632,92450.91,88267.2,M2000000632,600.15,4783.87,1669,1,0,Routine mobile money transaction to a known recipient.,0
+57,PAYMENT,324.9,C1000000633,37040.36,36715.45,M2000000633,8979.99,9304.89,1676,3,1,Funds transferred to a recipient with no previous transaction history.,0
+298,CASH_OUT,2422.66,C1000000634,48397.69,45975.04,M2000000634,42283.37,44706.02,1131,0,1,Funds transferred to a recipient with no previous transaction history.,0
+57,CASH_OUT,2529.51,C1000000635,49294.06,46764.55,M2000000635,39596.78,42126.29,2051,1,1,Funds transferred to a recipient with no previous transaction history.,0
+687,TRANSFER,42537.38,C1000000636,94658.92,52121.54,M2000000636,12544.52,55081.9,31,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+584,DEBIT,209.21,C1000000637,67109.74,66900.53,M2000000637,17509.93,17719.15,524,1,0,Routine mobile money transaction to a known recipient.,0
+161,CASH_IN,1840.32,C1000000638,87512.92,85672.59,M2000000638,28231.99,30072.32,432,2,0,Routine mobile money transaction to a known recipient.,0
+720,PAYMENT,3507.32,C1000000639,24139.07,20631.75,M2000000639,13260.43,16767.75,2347,2,0,Routine mobile money transaction to a known recipient.,0
+414,CASH_OUT,4623.96,C1000000640,91716.08,87092.11,M2000000640,30518.15,35142.11,1934,1,1,Funds transferred to a recipient with no previous transaction history.,0
+108,CASH_IN,1593.77,C1000000641,14724.87,13131.1,M2000000641,37588.54,39182.31,1372,2,0,Routine mobile money transaction to a known recipient.,0
+88,CASH_OUT,21964.38,C1000000642,69895.86,47931.48,M2000000642,46628.34,68592.71,86,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+459,CASH_OUT,185.72,C1000000643,20256.4,20070.68,M2000000643,26867.02,27052.75,343,3,0,Routine mobile money transaction to a known recipient.,0
+40,TRANSFER,3121.29,C1000000644,24170.52,21049.23,M2000000644,45441.32,48562.62,1806,2,0,Routine mobile money transaction to a known recipient.,0
+620,DEBIT,1497.05,C1000000645,40434.98,38937.93,M2000000645,10451.85,11948.91,1256,0,0,Routine mobile money transaction to a known recipient.,0
+461,PAYMENT,211.27,C1000000646,19056.04,18844.78,M2000000646,49232.72,49443.99,1334,0,0,Routine mobile money transaction to a known recipient.,0
+409,CASH_IN,1025.64,C1000000647,58714.51,57688.88,M2000000647,1050.46,2076.1,278,3,0,Routine mobile money transaction to a known recipient.,0
+694,CASH_IN,1916.84,C1000000648,53009.7,51092.86,M2000000648,20151.57,22068.41,345,3,0,Routine mobile money transaction to a known recipient.,0
+570,PAYMENT,612.53,C1000000649,47301.03,46688.51,M2000000649,24405.88,25018.4,2619,0,0,Routine mobile money transaction to a known recipient.,0
+307,DEBIT,4691.52,C1000000650,71576.8,66885.28,M2000000650,38265.81,42957.34,2973,2,0,Routine mobile money transaction to a known recipient.,0
+396,CASH_OUT,3992.01,C1000000651,41786.2,37794.19,M2000000651,14138.27,18130.28,2815,0,0,Routine mobile money transaction to a known recipient.,0
+101,TRANSFER,4593.42,C1000000652,43489.11,38895.69,M2000000652,11950.73,16544.15,937,0,0,Routine mobile money transaction to a known recipient.,0
+105,DEBIT,4348.97,C1000000653,25783.31,21434.34,M2000000653,16311.03,20660.0,747,1,0,Routine mobile money transaction to a known recipient.,0
+69,PAYMENT,2451.24,C1000000654,26691.47,24240.22,M2000000654,2922.9,5374.14,518,3,0,Routine mobile money transaction to a known recipient.,0
+90,CASH_OUT,1853.08,C1000000655,60414.19,58561.11,M2000000655,44217.17,46070.25,2505,3,0,Routine mobile money transaction to a known recipient.,0
+561,PAYMENT,3327.05,C1000000656,44019.5,40692.45,M2000000656,25231.86,28558.91,1263,2,1,Funds transferred to a recipient with no previous transaction history.,0
+610,PAYMENT,3310.1,C1000000657,98008.02,94697.92,M2000000657,21036.83,24346.93,1080,2,0,Routine mobile money transaction to a known recipient.,0
+464,TRANSFER,2339.72,C1000000658,73149.46,70809.74,M2000000658,22178.17,24517.89,2611,2,0,Routine mobile money transaction to a known recipient.,0
+636,PAYMENT,1936.39,C1000000659,87045.9,85109.51,M2000000659,49840.46,51776.85,796,1,0,Routine mobile money transaction to a known recipient.,0
+84,CASH_IN,2753.09,C1000000660,24379.49,21626.4,M2000000660,41323.23,44076.32,1937,3,0,Routine mobile money transaction to a known recipient.,0
+414,CASH_IN,4859.51,C1000000661,49593.65,44734.14,M2000000661,42892.89,47752.4,254,0,0,Routine mobile money transaction to a known recipient.,0
+428,PAYMENT,886.6,C1000000662,97459.78,96573.18,M2000000662,10070.32,10956.92,2557,3,0,Routine mobile money transaction to a known recipient.,0
+231,CASH_IN,1885.5,C1000000663,48389.41,46503.9,M2000000663,16461.53,18347.03,1819,1,0,Routine mobile money transaction to a known recipient.,0
+604,TRANSFER,2307.17,C1000000664,9766.66,7459.48,M2000000664,4834.73,7141.9,1471,3,0,Routine mobile money transaction to a known recipient.,0
+574,TRANSFER,3183.19,C1000000665,9470.55,6287.35,M2000000665,972.4,4155.6,1143,0,1,Funds transferred to a recipient with no previous transaction history.,0
+609,PAYMENT,3033.43,C1000000666,79432.64,76399.22,M2000000666,525.66,3559.09,1791,2,0,Routine mobile money transaction to a known recipient.,0
+219,PAYMENT,3962.05,C1000000667,89305.33,85343.29,M2000000667,44696.68,48658.72,1491,2,0,Routine mobile money transaction to a known recipient.,0
+156,PAYMENT,4635.27,C1000000668,48018.36,43383.09,M2000000668,13934.72,18569.98,1937,3,0,Routine mobile money transaction to a known recipient.,0
+237,CASH_OUT,2366.52,C1000000669,83246.33,80879.81,M2000000669,35450.08,37816.6,2056,0,0,Routine mobile money transaction to a known recipient.,0
+55,CASH_IN,2896.92,C1000000670,46758.48,43861.56,M2000000670,25523.01,28419.93,834,0,0,Routine mobile money transaction to a known recipient.,0
+497,CASH_IN,585.66,C1000000671,42326.39,41740.73,M2000000671,12935.55,13521.21,1297,2,0,Routine mobile money transaction to a known recipient.,0
+42,TRANSFER,40.86,C1000000672,13675.94,13635.09,M2000000672,8072.38,8113.24,1435,3,0,Routine mobile money transaction to a known recipient.,0
+423,TRANSFER,3943.12,C1000000673,70392.15,66449.03,M2000000673,37434.92,41378.05,372,2,0,Routine mobile money transaction to a known recipient.,0
+709,TRANSFER,4779.66,C1000000674,21070.38,16290.72,M2000000674,48872.83,53652.49,1194,3,0,Routine mobile money transaction to a known recipient.,0
+57,TRANSFER,43025.55,C1000000675,14856.85,0.0,M2000000675,14771.1,57796.65,29,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+288,PAYMENT,675.3,C1000000676,6297.86,5622.56,M2000000676,44786.32,45461.62,887,2,0,Routine mobile money transaction to a known recipient.,0
+76,DEBIT,3911.08,C1000000677,59766.45,55855.36,M2000000677,17103.47,21014.55,1009,2,0,Routine mobile money transaction to a known recipient.,0
+103,PAYMENT,945.65,C1000000678,18636.75,17691.1,M2000000678,9270.44,10216.09,2246,2,0,Routine mobile money transaction to a known recipient.,0
+584,PAYMENT,2233.13,C1000000679,87889.4,85656.26,M2000000679,12207.38,14440.51,1845,2,0,Routine mobile money transaction to a known recipient.,0
+713,PAYMENT,3592.89,C1000000680,29936.08,26343.19,M2000000680,29060.77,32653.66,1021,1,1,Funds transferred to a recipient with no previous transaction history.,0
+468,CASH_OUT,4834.0,C1000000681,38064.94,33230.93,M2000000681,44777.79,49611.79,2684,1,0,Routine mobile money transaction to a known recipient.,0
+678,CASH_OUT,4446.17,C1000000682,30343.35,25897.18,M2000000682,5976.54,10422.71,2331,1,0,Routine mobile money transaction to a known recipient.,0
+620,TRANSFER,41978.86,C1000000683,9551.82,0.0,M2000000683,47426.02,89404.88,89,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+122,CASH_OUT,1554.25,C1000000684,47247.71,45693.46,M2000000684,28827.25,30381.5,997,1,0,Routine mobile money transaction to a known recipient.,0
+674,CASH_OUT,23229.86,C1000000685,41184.58,17954.72,M2000000685,24802.14,48032.0,41,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+690,CASH_IN,2984.75,C1000000686,84954.09,81969.34,M2000000686,1517.69,4502.44,403,1,0,Routine mobile money transaction to a known recipient.,0
+93,DEBIT,1555.25,C1000000687,16307.02,14751.78,M2000000687,3446.39,5001.64,2652,1,1,Funds transferred to a recipient with no previous transaction history.,0
+646,CASH_OUT,3104.97,C1000000688,32524.16,29419.19,M2000000688,11937.59,15042.56,1489,1,0,Routine mobile money transaction to a known recipient.,0
+483,PAYMENT,3614.83,C1000000689,87291.57,83676.74,M2000000689,43579.29,47194.13,806,3,0,Routine mobile money transaction to a known recipient.,0
+296,PAYMENT,1215.88,C1000000690,30345.48,29129.6,M2000000690,25296.29,26512.17,1281,2,0,Routine mobile money transaction to a known recipient.,0
+589,CASH_IN,3735.55,C1000000691,22372.13,18636.58,M2000000691,11620.2,15355.75,1254,0,0,Routine mobile money transaction to a known recipient.,0
+227,DEBIT,1653.6,C1000000692,33888.99,32235.39,M2000000692,40581.35,42234.95,260,1,0,Routine mobile money transaction to a known recipient.,0
+493,PAYMENT,4919.69,C1000000693,9994.57,5074.88,M2000000693,5220.77,10140.46,1694,2,0,Routine mobile money transaction to a known recipient.,0
+259,PAYMENT,4576.34,C1000000694,58985.52,54409.18,M2000000694,13733.29,18309.63,2490,1,0,Routine mobile money transaction to a known recipient.,0
+579,CASH_OUT,2596.22,C1000000695,56953.71,54357.5,M2000000695,35722.98,38319.2,2007,3,0,Routine mobile money transaction to a known recipient.,0
+441,CASH_IN,1171.96,C1000000696,22267.54,21095.58,M2000000696,25206.64,26378.61,928,1,0,Routine mobile money transaction to a known recipient.,0
+91,CASH_IN,2236.39,C1000000697,48232.19,45995.79,M2000000697,8177.69,10414.08,2533,0,1,Funds transferred to a recipient with no previous transaction history.,0
+677,PAYMENT,1515.98,C1000000698,66171.26,64655.27,M2000000698,41716.24,43232.22,2351,2,0,Routine mobile money transaction to a known recipient.,0
+478,PAYMENT,1335.13,C1000000699,83255.91,81920.77,M2000000699,4263.42,5598.55,1739,2,0,Routine mobile money transaction to a known recipient.,0
+16,PAYMENT,1489.72,C1000000700,99909.7,98419.98,M2000000700,11016.37,12506.09,1704,3,1,Funds transferred to a recipient with no previous transaction history.,0
+92,CASH_IN,736.12,C1000000701,30378.69,29642.56,M2000000701,45533.25,46269.37,2651,0,0,Routine mobile money transaction to a known recipient.,0
+426,TRANSFER,4142.65,C1000000702,9684.35,5541.71,M2000000702,12873.96,17016.61,1972,0,0,Routine mobile money transaction to a known recipient.,0
+560,TRANSFER,676.34,C1000000703,97101.64,96425.3,M2000000703,22696.31,23372.64,2590,1,0,Routine mobile money transaction to a known recipient.,0
+3,CASH_IN,3682.24,C1000000704,37391.39,33709.14,M2000000704,49883.61,53565.86,438,1,0,Routine mobile money transaction to a known recipient.,0
+735,PAYMENT,3018.44,C1000000705,73906.01,70887.57,M2000000705,41818.93,44837.36,2234,2,0,Routine mobile money transaction to a known recipient.,0
+412,CASH_OUT,118.01,C1000000706,53851.57,53733.55,M2000000706,26959.55,27077.57,1224,0,0,Routine mobile money transaction to a known recipient.,0
+509,TRANSFER,4559.97,C1000000707,14216.73,9656.76,M2000000707,3211.93,7771.9,685,2,1,Funds transferred to a recipient with no previous transaction history.,0
+76,PAYMENT,284.96,C1000000708,93212.78,92927.82,M2000000708,32054.31,32339.26,2395,1,0,Routine mobile money transaction to a known recipient.,0
+701,DEBIT,4658.08,C1000000709,50397.4,45739.32,M2000000709,17764.2,22422.28,2975,2,0,Routine mobile money transaction to a known recipient.,0
+656,PAYMENT,3500.68,C1000000710,37589.91,34089.24,M2000000710,33346.8,36847.48,2392,3,0,Routine mobile money transaction to a known recipient.,0
+149,CASH_IN,2992.43,C1000000711,47658.59,44666.15,M2000000711,22965.18,25957.62,1037,0,0,Routine mobile money transaction to a known recipient.,0
+609,TRANSFER,3686.76,C1000000712,84689.74,81002.97,M2000000712,43856.02,47542.79,1811,1,0,Routine mobile money transaction to a known recipient.,0
+264,PAYMENT,970.54,C1000000713,82948.21,81977.67,M2000000713,38001.75,38972.29,2670,1,0,Routine mobile money transaction to a known recipient.,0
+502,PAYMENT,2195.84,C1000000714,13678.56,11482.72,M2000000714,37832.33,40028.17,1362,0,0,Routine mobile money transaction to a known recipient.,0
+614,CASH_OUT,949.28,C1000000715,42676.1,41726.83,M2000000715,6243.5,7192.78,638,2,1,Funds transferred to a recipient with no previous transaction history.,0
+216,CASH_IN,2868.12,C1000000716,38213.37,35345.24,M2000000716,29817.32,32685.45,2151,0,0,Routine mobile money transaction to a known recipient.,0
+554,TRANSFER,2209.29,C1000000717,72983.97,70774.68,M2000000717,34347.07,36556.36,1930,3,0,Routine mobile money transaction to a known recipient.,0
+129,CASH_OUT,1768.88,C1000000718,69238.6,67469.72,M2000000718,42930.01,44698.89,372,1,0,Routine mobile money transaction to a known recipient.,0
+565,CASH_IN,2569.05,C1000000719,62214.35,59645.3,M2000000719,16116.24,18685.29,754,2,1,Funds transferred to a recipient with no previous transaction history.,0
+212,PAYMENT,3519.35,C1000000720,52236.77,48717.42,M2000000720,47515.35,51034.7,1115,0,1,Funds transferred to a recipient with no previous transaction history.,0
+46,PAYMENT,1577.67,C1000000721,60080.32,58502.65,M2000000721,8325.18,9902.85,2010,0,1,Funds transferred to a recipient with no previous transaction history.,0
+458,PAYMENT,1096.47,C1000000722,50939.59,49843.12,M2000000722,732.36,1828.82,1049,1,0,Routine mobile money transaction to a known recipient.,0
+705,PAYMENT,2508.09,C1000000723,27123.52,24615.43,M2000000723,7838.02,10346.11,2153,2,0,Routine mobile money transaction to a known recipient.,0
+103,PAYMENT,1554.22,C1000000724,98488.5,96934.28,M2000000724,14612.45,16166.67,1412,0,0,Routine mobile money transaction to a known recipient.,0
+176,TRANSFER,286.67,C1000000725,30240.13,29953.46,M2000000725,44790.79,45077.46,2452,3,0,Routine mobile money transaction to a known recipient.,0
+28,PAYMENT,4535.86,C1000000726,48023.92,43488.06,M2000000726,47285.76,51821.61,2592,3,0,Routine mobile money transaction to a known recipient.,0
+592,PAYMENT,2350.61,C1000000727,36889.83,34539.22,M2000000727,28729.11,31079.72,636,1,0,Routine mobile money transaction to a known recipient.,0
+181,DEBIT,3979.94,C1000000728,66125.75,62145.81,M2000000728,9859.15,13839.09,1753,3,0,Routine mobile money transaction to a known recipient.,0
+66,PAYMENT,443.05,C1000000729,16838.43,16395.38,M2000000729,18294.96,18738.01,2829,1,0,Routine mobile money transaction to a known recipient.,0
+336,PAYMENT,3416.53,C1000000730,8705.61,5289.08,M2000000730,22778.34,26194.87,1728,0,1,Funds transferred to a recipient with no previous transaction history.,0
+59,PAYMENT,711.55,C1000000731,22425.25,21713.69,M2000000731,342.04,1053.59,2616,0,0,Routine mobile money transaction to a known recipient.,0
+123,PAYMENT,1139.12,C1000000732,31127.35,29988.23,M2000000732,11180.63,12319.75,2067,3,0,Routine mobile money transaction to a known recipient.,0
+337,TRANSFER,1920.34,C1000000733,46587.68,44667.34,M2000000733,15518.54,17438.88,229,1,0,Routine mobile money transaction to a known recipient.,0
+100,CASH_IN,2251.88,C1000000734,75055.99,72804.11,M2000000734,12641.87,14893.75,1962,1,0,Routine mobile money transaction to a known recipient.,0
+682,TRANSFER,1364.44,C1000000735,38204.67,36840.23,M2000000735,15786.06,17150.5,1142,1,0,Routine mobile money transaction to a known recipient.,0
+270,CASH_IN,1882.85,C1000000736,83185.34,81302.49,M2000000736,11751.56,13634.42,2219,0,0,Routine mobile money transaction to a known recipient.,0
+532,TRANSFER,4344.08,C1000000737,60061.69,55717.61,M2000000737,45630.25,49974.33,963,0,1,Funds transferred to a recipient with no previous transaction history.,0
+520,PAYMENT,4996.76,C1000000738,69494.3,64497.54,M2000000738,11839.88,16836.64,550,1,0,Routine mobile money transaction to a known recipient.,0
+579,PAYMENT,3977.6,C1000000739,10867.43,6889.83,M2000000739,36717.5,40695.1,1694,0,0,Routine mobile money transaction to a known recipient.,0
+62,CASH_IN,1365.87,C1000000740,13397.71,12031.84,M2000000740,17111.28,18477.15,2780,0,0,Routine mobile money transaction to a known recipient.,0
+445,DEBIT,2577.66,C1000000741,82980.66,80402.99,M2000000741,14073.87,16651.53,1254,2,0,Routine mobile money transaction to a known recipient.,0
+581,CASH_IN,3293.17,C1000000742,28152.28,24859.11,M2000000742,15294.74,18587.91,120,1,0,Routine mobile money transaction to a known recipient.,0
+71,DEBIT,3545.83,C1000000743,39315.53,35769.69,M2000000743,31865.11,35410.94,857,2,0,Routine mobile money transaction to a known recipient.,0
+188,CASH_IN,2915.36,C1000000744,82525.39,79610.03,M2000000744,21603.36,24518.73,486,0,1,Funds transferred to a recipient with no previous transaction history.,0
+597,PAYMENT,4434.11,C1000000745,64851.77,60417.66,M2000000745,20869.15,25303.26,2122,2,0,Routine mobile money transaction to a known recipient.,0
+381,PAYMENT,153.72,C1000000746,47719.31,47565.59,M2000000746,17263.23,17416.95,645,2,0,Routine mobile money transaction to a known recipient.,0
+719,CASH_OUT,2535.16,C1000000747,85900.23,83365.07,M2000000747,43189.48,45724.64,914,2,0,Routine mobile money transaction to a known recipient.,0
+682,CASH_IN,3452.06,C1000000748,46352.81,42900.75,M2000000748,26257.69,29709.75,1012,1,1,Funds transferred to a recipient with no previous transaction history.,0
+524,PAYMENT,3734.63,C1000000749,98314.33,94579.69,M2000000749,19145.15,22879.79,318,2,0,Routine mobile money transaction to a known recipient.,0
+412,DEBIT,2206.5,C1000000750,61775.08,59568.58,M2000000750,36946.52,39153.02,1998,1,0,Routine mobile money transaction to a known recipient.,0
+551,PAYMENT,2245.95,C1000000751,64546.25,62300.3,M2000000751,17937.13,20183.07,1860,0,0,Routine mobile money transaction to a known recipient.,0
+106,PAYMENT,2213.1,C1000000752,87551.11,85338.01,M2000000752,45222.64,47435.75,842,0,0,Routine mobile money transaction to a known recipient.,0
+70,PAYMENT,2935.32,C1000000753,49073.95,46138.63,M2000000753,12290.93,15226.24,1185,0,0,Routine mobile money transaction to a known recipient.,0
+455,PAYMENT,2321.37,C1000000754,65523.16,63201.79,M2000000754,44933.39,47254.75,1651,2,0,Routine mobile money transaction to a known recipient.,0
+52,CASH_IN,4650.38,C1000000755,33727.6,29077.22,M2000000755,2540.13,7190.51,814,0,0,Routine mobile money transaction to a known recipient.,0
+632,DEBIT,4633.66,C1000000756,54140.86,49507.2,M2000000756,4210.65,8844.31,1164,2,0,Routine mobile money transaction to a known recipient.,0
+460,TRANSFER,1800.19,C1000000757,45835.24,44035.05,M2000000757,15322.12,17122.31,793,2,0,Routine mobile money transaction to a known recipient.,0
+722,PAYMENT,1234.82,C1000000758,68974.87,67740.06,M2000000758,30724.97,31959.79,2743,0,0,Routine mobile money transaction to a known recipient.,0
+139,CASH_IN,2550.7,C1000000759,25966.41,23415.71,M2000000759,26665.42,29216.12,1406,3,0,Routine mobile money transaction to a known recipient.,0
+299,PAYMENT,1068.29,C1000000760,44057.09,42988.81,M2000000760,11716.25,12784.54,1020,2,0,Routine mobile money transaction to a known recipient.,0
+543,DEBIT,527.15,C1000000761,30541.41,30014.26,M2000000761,49898.87,50426.02,1785,1,0,Routine mobile money transaction to a known recipient.,0
+323,PAYMENT,741.58,C1000000762,63547.62,62806.05,M2000000762,2243.03,2984.6,1308,3,0,Routine mobile money transaction to a known recipient.,0
+379,PAYMENT,4496.13,C1000000763,15997.2,11501.07,M2000000763,42209.29,46705.42,2943,0,0,Routine mobile money transaction to a known recipient.,0
+76,DEBIT,3861.46,C1000000764,91237.32,87375.86,M2000000764,4370.84,8232.3,445,0,1,Funds transferred to a recipient with no previous transaction history.,0
+69,PAYMENT,1093.35,C1000000765,19045.98,17952.64,M2000000765,47043.81,48137.16,2439,1,0,Routine mobile money transaction to a known recipient.,0
+220,CASH_IN,758.05,C1000000766,66289.26,65531.21,M2000000766,848.46,1606.5,2865,2,0,Routine mobile money transaction to a known recipient.,0
+101,PAYMENT,2518.12,C1000000767,6365.43,3847.31,M2000000767,2475.63,4993.76,1490,0,1,Funds transferred to a recipient with no previous transaction history.,0
+537,PAYMENT,76.27,C1000000768,52401.95,52325.68,M2000000768,3610.66,3686.93,1030,3,0,Routine mobile money transaction to a known recipient.,0
+13,PAYMENT,3828.09,C1000000769,66584.41,62756.32,M2000000769,8619.32,12447.41,543,2,0,Routine mobile money transaction to a known recipient.,0
+205,CASH_OUT,3042.81,C1000000770,77440.73,74397.92,M2000000770,29246.54,32289.36,914,3,0,Routine mobile money transaction to a known recipient.,0
+200,CASH_IN,606.05,C1000000771,48220.9,47614.85,M2000000771,37673.78,38279.83,2958,0,0,Routine mobile money transaction to a known recipient.,0
+601,PAYMENT,3349.64,C1000000772,33205.09,29855.45,M2000000772,31.38,3381.01,2153,3,1,Funds transferred to a recipient with no previous transaction history.,0
+384,CASH_IN,462.7,C1000000773,17245.75,16783.05,M2000000773,35999.84,36462.54,817,3,1,Funds transferred to a recipient with no previous transaction history.,0
+169,PAYMENT,4804.54,C1000000774,65724.17,60919.64,M2000000774,11784.13,16588.67,1099,0,0,Routine mobile money transaction to a known recipient.,0
+227,PAYMENT,4013.22,C1000000775,9228.36,5215.14,M2000000775,14456.84,18470.06,235,1,0,Routine mobile money transaction to a known recipient.,0
+279,CASH_OUT,3504.74,C1000000776,12498.34,8993.6,M2000000776,9583.57,13088.3,2894,0,1,Funds transferred to a recipient with no previous transaction history.,0
+589,PAYMENT,4751.89,C1000000777,85579.3,80827.4,M2000000777,24649.14,29401.03,2535,1,0,Routine mobile money transaction to a known recipient.,0
+17,PAYMENT,1699.67,C1000000778,60850.72,59151.05,M2000000778,46727.01,48426.68,2938,1,0,Routine mobile money transaction to a known recipient.,0
+523,TRANSFER,4542.65,C1000000779,15147.99,10605.34,M2000000779,11942.26,16484.91,702,0,0,Routine mobile money transaction to a known recipient.,0
+16,CASH_OUT,852.61,C1000000780,8340.13,7487.52,M2000000780,16157.26,17009.87,1878,0,0,Routine mobile money transaction to a known recipient.,0
+134,PAYMENT,1789.23,C1000000781,31420.66,29631.43,M2000000781,9221.76,11010.99,2158,3,0,Routine mobile money transaction to a known recipient.,0
+103,PAYMENT,3800.01,C1000000782,7009.23,3209.23,M2000000782,20946.65,24746.65,1179,0,1,Funds transferred to a recipient with no previous transaction history.,0
+506,CASH_OUT,2823.05,C1000000783,9966.51,7143.47,M2000000783,42627.13,45450.18,1311,2,0,Routine mobile money transaction to a known recipient.,0
+273,TRANSFER,1769.12,C1000000784,91061.61,89292.49,M2000000784,6331.86,8100.98,2771,2,0,Routine mobile money transaction to a known recipient.,0
+288,PAYMENT,1179.51,C1000000785,97766.52,96587.01,M2000000785,18812.97,19992.47,585,2,1,Funds transferred to a recipient with no previous transaction history.,0
+86,CASH_IN,644.85,C1000000786,98966.91,98322.05,M2000000786,13252.36,13897.22,1907,2,0,Routine mobile money transaction to a known recipient.,0
+599,CASH_IN,577.09,C1000000787,87202.98,86625.89,M2000000787,30142.32,30719.41,1348,2,0,Routine mobile money transaction to a known recipient.,0
+364,CASH_IN,2944.75,C1000000788,88614.7,85669.95,M2000000788,9749.84,12694.59,1028,2,0,Routine mobile money transaction to a known recipient.,0
+504,CASH_IN,520.64,C1000000789,65553.24,65032.6,M2000000789,40091.29,40611.93,477,1,0,Routine mobile money transaction to a known recipient.,0
+714,TRANSFER,3704.49,C1000000790,14048.65,10344.16,M2000000790,1373.53,5078.02,1252,2,0,Routine mobile money transaction to a known recipient.,0
+412,PAYMENT,4731.47,C1000000791,9780.68,5049.21,M2000000791,3145.37,7876.85,1816,2,0,Routine mobile money transaction to a known recipient.,0
+480,PAYMENT,1022.34,C1000000792,51880.6,50858.26,M2000000792,46158.7,47181.04,1128,1,1,Funds transferred to a recipient with no previous transaction history.,0
+101,CASH_OUT,1867.81,C1000000793,43703.75,41835.94,M2000000793,49328.47,51196.29,1373,3,1,Funds transferred to a recipient with no previous transaction history.,0
+214,PAYMENT,1520.09,C1000000794,84461.78,82941.69,M2000000794,25596.93,27117.02,332,0,0,Routine mobile money transaction to a known recipient.,0
+647,CASH_IN,4413.22,C1000000795,61382.16,56968.94,M2000000795,10505.89,14919.11,1350,2,0,Routine mobile money transaction to a known recipient.,0
+283,CASH_IN,1953.68,C1000000796,39209.46,37255.78,M2000000796,4491.11,6444.79,1271,1,0,Routine mobile money transaction to a known recipient.,0
+24,CASH_IN,3490.18,C1000000797,94060.71,90570.53,M2000000797,34596.37,38086.55,2417,3,0,Routine mobile money transaction to a known recipient.,0
+674,CASH_OUT,4212.55,C1000000798,71811.61,67599.06,M2000000798,20126.32,24338.86,1426,3,0,Routine mobile money transaction to a known recipient.,0
+732,PAYMENT,1320.72,C1000000799,50950.63,49629.91,M2000000799,15777.67,17098.4,2253,3,0,Routine mobile money transaction to a known recipient.,0
+354,CASH_IN,2487.61,C1000000800,93507.63,91020.02,M2000000800,5241.79,7729.4,2446,2,0,Routine mobile money transaction to a known recipient.,0
+92,CASH_OUT,1839.09,C1000000801,80853.08,79013.99,M2000000801,35361.42,37200.51,776,0,1,Funds transferred to a recipient with no previous transaction history.,0
+112,PAYMENT,1902.62,C1000000802,98663.75,96761.12,M2000000802,39034.1,40936.73,1575,1,0,Routine mobile money transaction to a known recipient.,0
+595,PAYMENT,2471.47,C1000000803,41458.38,38986.91,M2000000803,48603.97,51075.44,1310,2,0,Routine mobile money transaction to a known recipient.,0
+403,TRANSFER,34282.6,C1000000804,92380.29,58097.7,M2000000804,4742.46,39025.06,67,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+620,PAYMENT,3787.06,C1000000805,80754.95,76967.89,M2000000805,36005.57,39792.63,299,0,0,Routine mobile money transaction to a known recipient.,0
+147,PAYMENT,4460.45,C1000000806,15982.53,11522.09,M2000000806,19431.55,23891.99,424,3,0,Routine mobile money transaction to a known recipient.,0
+105,PAYMENT,3320.82,C1000000807,49934.11,46613.29,M2000000807,25984.25,29305.07,1831,1,0,Routine mobile money transaction to a known recipient.,0
+379,PAYMENT,4516.11,C1000000808,37390.04,32873.93,M2000000808,44975.64,49491.75,2853,2,0,Routine mobile money transaction to a known recipient.,0
+444,TRANSFER,46776.76,C1000000809,61132.3,14355.53,M2000000809,32636.41,79413.17,2,5,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+500,PAYMENT,4248.85,C1000000810,53344.1,49095.24,M2000000810,3122.21,7371.07,1240,2,0,Routine mobile money transaction to a known recipient.,0
+376,CASH_OUT,2848.38,C1000000811,96826.12,93977.75,M2000000811,22610.76,25459.13,2846,3,1,Funds transferred to a recipient with no previous transaction history.,0
+152,PAYMENT,4822.52,C1000000812,88718.81,83896.3,M2000000812,17509.33,22331.84,2574,1,0,Routine mobile money transaction to a known recipient.,0
+136,DEBIT,98.39,C1000000813,64962.87,64864.48,M2000000813,8180.82,8279.22,1801,2,0,Routine mobile money transaction to a known recipient.,0
+687,DEBIT,1887.19,C1000000814,81835.95,79948.76,M2000000814,18088.42,19975.61,1921,2,0,Routine mobile money transaction to a known recipient.,0
+698,PAYMENT,3644.83,C1000000815,23474.03,19829.21,M2000000815,28097.41,31742.23,2870,3,0,Routine mobile money transaction to a known recipient.,0
+392,PAYMENT,156.2,C1000000816,12288.72,12132.52,M2000000816,21314.89,21471.09,204,0,0,Routine mobile money transaction to a known recipient.,0
+11,CASH_OUT,4754.22,C1000000817,10007.43,5253.21,M2000000817,1878.31,6632.53,2332,1,0,Routine mobile money transaction to a known recipient.,0
+118,TRANSFER,17026.64,C1000000818,16942.06,0.0,M2000000818,20721.7,37748.34,53,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+80,PAYMENT,1438.54,C1000000819,65365.65,63927.12,M2000000819,40288.2,41726.73,2940,2,0,Routine mobile money transaction to a known recipient.,0
+640,TRANSFER,2076.52,C1000000820,5698.99,3622.48,M2000000820,25910.29,27986.8,1850,3,0,Routine mobile money transaction to a known recipient.,0
+333,CASH_IN,3881.6,C1000000821,95727.18,91845.57,M2000000821,45981.75,49863.35,2711,3,0,Routine mobile money transaction to a known recipient.,0
+284,PAYMENT,333.85,C1000000822,49631.41,49297.56,M2000000822,22773.28,23107.13,2801,1,0,Routine mobile money transaction to a known recipient.,0
+23,PAYMENT,3164.29,C1000000823,92013.82,88849.53,M2000000823,30772.57,33936.86,833,3,0,Routine mobile money transaction to a known recipient.,0
+240,TRANSFER,4561.92,C1000000824,75424.33,70862.41,M2000000824,41380.51,45942.43,2996,2,0,Routine mobile money transaction to a known recipient.,0
+422,CASH_IN,540.17,C1000000825,28432.36,27892.2,M2000000825,22980.74,23520.9,757,2,0,Routine mobile money transaction to a known recipient.,0
+52,PAYMENT,4959.24,C1000000826,45545.09,40585.84,M2000000826,32436.76,37396.0,1792,1,0,Routine mobile money transaction to a known recipient.,0
+407,PAYMENT,3470.07,C1000000827,52327.98,48857.91,M2000000827,16476.52,19946.59,899,1,0,Routine mobile money transaction to a known recipient.,0
+208,TRANSFER,2207.47,C1000000828,60391.43,58183.96,M2000000828,48010.9,50218.37,1689,0,0,Routine mobile money transaction to a known recipient.,0
+444,TRANSFER,1652.08,C1000000829,94365.57,92713.49,M2000000829,2389.07,4041.15,255,0,0,Routine mobile money transaction to a known recipient.,0
+402,TRANSFER,1986.31,C1000000830,41627.49,39641.18,M2000000830,45770.81,47757.12,674,3,0,Routine mobile money transaction to a known recipient.,0
+249,PAYMENT,1354.4,C1000000831,36952.84,35598.45,M2000000831,29337.41,30691.8,325,2,0,Routine mobile money transaction to a known recipient.,0
+394,CASH_OUT,4738.35,C1000000832,61126.43,56388.08,M2000000832,36072.46,40810.81,1505,1,0,Routine mobile money transaction to a known recipient.,0
+699,TRANSFER,2580.81,C1000000833,57506.87,54926.06,M2000000833,5737.1,8317.91,693,3,0,Routine mobile money transaction to a known recipient.,0
+293,CASH_OUT,36857.34,C1000000834,67397.45,30540.11,M2000000834,9910.31,46767.65,22,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+113,PAYMENT,4844.39,C1000000835,57410.36,52565.97,M2000000835,42054.81,46899.19,1217,2,0,Routine mobile money transaction to a known recipient.,0
+212,CASH_IN,2500.86,C1000000836,73516.32,71015.47,M2000000836,11519.75,14020.61,2961,0,0,Routine mobile money transaction to a known recipient.,0
+45,CASH_OUT,1333.49,C1000000837,51241.35,49907.86,M2000000837,35116.25,36449.74,247,1,0,Routine mobile money transaction to a known recipient.,0
+379,PAYMENT,362.04,C1000000838,67505.24,67143.2,M2000000838,41194.82,41556.86,2452,2,0,Routine mobile money transaction to a known recipient.,0
+552,PAYMENT,3253.26,C1000000839,56307.54,53054.27,M2000000839,37480.71,40733.98,1085,3,0,Routine mobile money transaction to a known recipient.,0
+692,PAYMENT,2417.64,C1000000840,23509.85,21092.21,M2000000840,24566.52,26984.16,2636,2,0,Routine mobile money transaction to a known recipient.,0
+129,DEBIT,2127.62,C1000000841,33397.98,31270.37,M2000000841,20540.82,22668.44,778,0,0,Routine mobile money transaction to a known recipient.,0
+605,DEBIT,2224.07,C1000000842,18796.38,16572.31,M2000000842,26215.75,28439.82,1741,0,0,Routine mobile money transaction to a known recipient.,0
+220,TRANSFER,8602.85,C1000000843,67547.96,58945.11,M2000000843,14338.34,22941.2,24,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+455,TRANSFER,4274.03,C1000000844,79370.62,75096.59,M2000000844,42275.54,46549.57,2115,3,0,Routine mobile money transaction to a known recipient.,0
+29,CASH_IN,4274.83,C1000000845,19790.8,15515.97,M2000000845,11283.23,15558.06,2011,0,0,Routine mobile money transaction to a known recipient.,0
+77,PAYMENT,942.67,C1000000846,74869.04,73926.37,M2000000846,4000.91,4943.58,2942,3,0,Routine mobile money transaction to a known recipient.,0
+326,TRANSFER,1170.69,C1000000847,25941.6,24770.91,M2000000847,46264.41,47435.1,2852,0,0,Routine mobile money transaction to a known recipient.,0
+604,PAYMENT,316.11,C1000000848,81471.85,81155.74,M2000000848,48366.41,48682.51,1900,1,0,Routine mobile money transaction to a known recipient.,0
+449,TRANSFER,49066.85,C1000000849,75642.24,26575.39,M2000000849,37513.59,86580.44,65,5,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+439,TRANSFER,31354.45,C1000000850,72736.36,41381.91,M2000000850,18314.32,49668.76,52,4,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+676,CASH_IN,1423.26,C1000000851,22462.22,21038.96,M2000000851,28846.81,30270.07,910,0,0,Routine mobile money transaction to a known recipient.,0
+161,PAYMENT,592.28,C1000000852,76013.73,75421.45,M2000000852,27488.23,28080.51,1231,0,0,Routine mobile money transaction to a known recipient.,0
+732,CASH_IN,4407.48,C1000000853,92403.63,87996.15,M2000000853,13534.18,17941.66,238,1,0,Routine mobile money transaction to a known recipient.,0
+662,TRANSFER,2520.19,C1000000854,88010.5,85490.31,M2000000854,25091.02,27611.21,2412,2,0,Routine mobile money transaction to a known recipient.,0
+152,TRANSFER,26181.54,C1000000855,80098.79,53917.25,M2000000855,22697.94,48879.49,33,8,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+477,PAYMENT,3085.04,C1000000856,16162.67,13077.63,M2000000856,12599.91,15684.95,1719,2,0,Routine mobile money transaction to a known recipient.,0
+202,TRANSFER,2237.31,C1000000857,81675.17,79437.86,M2000000857,26164.31,28401.62,146,3,0,Routine mobile money transaction to a known recipient.,0
+249,CASH_OUT,4094.78,C1000000858,23559.1,19464.32,M2000000858,4337.43,8432.21,2493,2,0,Routine mobile money transaction to a known recipient.,0
+51,CASH_OUT,191.34,C1000000859,23968.63,23777.28,M2000000859,18563.55,18754.89,2527,0,0,Routine mobile money transaction to a known recipient.,0
+716,CASH_OUT,2627.26,C1000000860,77881.22,75253.96,M2000000860,48634.44,51261.7,1055,1,0,Routine mobile money transaction to a known recipient.,0
+146,CASH_IN,1734.83,C1000000861,18147.77,16412.94,M2000000861,33288.26,35023.09,640,3,0,Routine mobile money transaction to a known recipient.,0
+386,TRANSFER,355.83,C1000000862,29307.89,28952.06,M2000000862,20353.84,20709.67,802,2,0,Routine mobile money transaction to a known recipient.,0
+628,PAYMENT,3972.73,C1000000863,30428.5,26455.77,M2000000863,20529.93,24502.67,2552,3,0,Routine mobile money transaction to a known recipient.,0
+617,PAYMENT,955.88,C1000000864,23810.29,22854.41,M2000000864,21901.09,22856.97,1170,2,0,Routine mobile money transaction to a known recipient.,0
+65,CASH_OUT,1204.46,C1000000865,11230.01,10025.56,M2000000865,36470.77,37675.23,1156,1,0,Routine mobile money transaction to a known recipient.,0
+82,PAYMENT,2214.85,C1000000866,36540.07,34325.22,M2000000866,37222.11,39436.96,560,3,0,Routine mobile money transaction to a known recipient.,0
+461,PAYMENT,1402.93,C1000000867,11009.07,9606.14,M2000000867,6585.48,7988.41,1383,2,0,Routine mobile money transaction to a known recipient.,0
+587,TRANSFER,28542.11,C1000000868,29797.7,1255.59,M2000000868,43788.13,72330.24,54,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+387,TRANSFER,1553.75,C1000000869,33252.37,31698.62,M2000000869,34086.24,35639.99,938,2,1,Funds transferred to a recipient with no previous transaction history.,0
+26,CASH_IN,3952.76,C1000000870,31968.43,28015.67,M2000000870,24114.57,28067.32,805,1,0,Routine mobile money transaction to a known recipient.,0
+308,PAYMENT,1784.09,C1000000871,59265.23,57481.13,M2000000871,37269.89,39053.98,2771,0,0,Routine mobile money transaction to a known recipient.,0
+168,CASH_OUT,2037.97,C1000000872,30380.7,28342.73,M2000000872,12227.02,14264.99,199,0,0,Routine mobile money transaction to a known recipient.,0
+646,CASH_OUT,2496.01,C1000000873,17392.88,14896.87,M2000000873,628.89,3124.9,2137,3,0,Routine mobile money transaction to a known recipient.,0
+165,CASH_IN,2194.53,C1000000874,89249.89,87055.36,M2000000874,44442.75,46637.28,2601,0,0,Routine mobile money transaction to a known recipient.,0
+239,CASH_IN,2879.6,C1000000875,57220.04,54340.44,M2000000875,42888.21,45767.81,2351,0,0,Routine mobile money transaction to a known recipient.,0
+402,TRANSFER,15062.11,C1000000876,68122.81,53060.7,M2000000876,35439.96,50502.08,74,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+637,TRANSFER,2215.12,C1000000877,59167.79,56952.67,M2000000877,43092.19,45307.31,2682,0,0,Routine mobile money transaction to a known recipient.,0
+506,CASH_OUT,44699.26,C1000000878,99976.4,55277.14,M2000000878,36246.56,80945.82,9,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+162,PAYMENT,1528.49,C1000000879,47710.42,46181.92,M2000000879,41843.17,43371.67,1184,3,0,Routine mobile money transaction to a known recipient.,0
+169,CASH_OUT,17908.1,C1000000880,20586.04,2677.94,M2000000880,14259.33,32167.43,49,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+597,PAYMENT,2803.38,C1000000881,30108.48,27305.1,M2000000881,14362.07,17165.45,2301,2,0,Routine mobile money transaction to a known recipient.,0
+639,TRANSFER,3184.17,C1000000882,19907.14,16722.97,M2000000882,751.13,3935.29,805,3,0,Routine mobile money transaction to a known recipient.,0
+317,TRANSFER,283.18,C1000000883,52797.69,52514.51,M2000000883,15796.79,16079.97,2091,0,0,Routine mobile money transaction to a known recipient.,0
+266,DEBIT,3893.91,C1000000884,58606.93,54713.02,M2000000884,20514.64,24408.55,635,3,0,Routine mobile money transaction to a known recipient.,0
+496,CASH_OUT,1998.41,C1000000885,32130.06,30131.65,M2000000885,48080.57,50078.98,1626,2,0,Routine mobile money transaction to a known recipient.,0
+495,CASH_OUT,748.82,C1000000886,46158.84,45410.02,M2000000886,39984.59,40733.41,1923,0,0,Routine mobile money transaction to a known recipient.,0
+20,CASH_OUT,42092.06,C1000000887,14477.54,0.0,M2000000887,2725.59,44817.65,77,8,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+460,PAYMENT,2548.33,C1000000888,61773.25,59224.92,M2000000888,40471.37,43019.71,2493,0,0,Routine mobile money transaction to a known recipient.,0
+106,PAYMENT,4876.47,C1000000889,82054.93,77178.46,M2000000889,9862.13,14738.6,2999,1,0,Routine mobile money transaction to a known recipient.,0
+330,CASH_IN,4811.36,C1000000890,41824.34,37012.98,M2000000890,16159.71,20971.07,673,0,0,Routine mobile money transaction to a known recipient.,0
+178,TRANSFER,791.08,C1000000891,20142.51,19351.43,M2000000891,48401.11,49192.19,2120,2,1,Funds transferred to a recipient with no previous transaction history.,0
+326,CASH_IN,436.19,C1000000892,34437.24,34001.05,M2000000892,25375.45,25811.64,967,1,0,Routine mobile money transaction to a known recipient.,0
+477,CASH_IN,1141.53,C1000000893,79222.61,78081.09,M2000000893,970.06,2111.59,1993,2,0,Routine mobile money transaction to a known recipient.,0
+159,PAYMENT,1383.2,C1000000894,26484.4,25101.2,M2000000894,43641.51,45024.71,1188,1,0,Routine mobile money transaction to a known recipient.,0
+668,CASH_IN,2666.48,C1000000895,22066.87,19400.39,M2000000895,28903.61,31570.08,2160,0,0,Routine mobile money transaction to a known recipient.,0
+112,CASH_OUT,2143.26,C1000000896,36217.41,34074.15,M2000000896,14245.66,16388.93,2936,1,0,Routine mobile money transaction to a known recipient.,0
+439,CASH_OUT,963.62,C1000000897,77887.17,76923.56,M2000000897,10294.37,11257.98,2817,0,0,Routine mobile money transaction to a known recipient.,0
+450,PAYMENT,4273.73,C1000000898,39030.81,34757.08,M2000000898,7469.97,11743.7,932,3,0,Routine mobile money transaction to a known recipient.,0
+31,PAYMENT,2558.31,C1000000899,76809.21,74250.9,M2000000899,24170.11,26728.42,1398,2,0,Routine mobile money transaction to a known recipient.,0
+136,PAYMENT,28.24,C1000000900,69653.85,69625.6,M2000000900,42942.08,42970.32,1323,2,0,Routine mobile money transaction to a known recipient.,0
+677,PAYMENT,1319.93,C1000000901,81110.59,79790.66,M2000000901,18858.94,20178.87,943,0,0,Routine mobile money transaction to a known recipient.,0
+684,CASH_IN,4635.75,C1000000902,76730.74,72094.99,M2000000902,33616.34,38252.09,1166,2,0,Routine mobile money transaction to a known recipient.,0
+651,PAYMENT,2065.61,C1000000903,85798.61,83732.99,M2000000903,43892.37,45957.98,649,0,1,Funds transferred to a recipient with no previous transaction history.,0
+551,CASH_IN,2021.16,C1000000904,65623.29,63602.13,M2000000904,16028.16,18049.32,1189,3,0,Routine mobile money transaction to a known recipient.,0
+382,DEBIT,652.48,C1000000905,35139.62,34487.14,M2000000905,38315.2,38967.69,1836,0,0,Routine mobile money transaction to a known recipient.,0
+152,CASH_OUT,4061.72,C1000000906,11876.99,7815.27,M2000000906,14518.41,18580.13,231,3,0,Routine mobile money transaction to a known recipient.,0
+264,CASH_IN,1151.07,C1000000907,76509.08,75358.01,M2000000907,23688.66,24839.73,852,3,0,Routine mobile money transaction to a known recipient.,0
+561,CASH_IN,2346.03,C1000000908,44296.23,41950.21,M2000000908,14640.64,16986.67,685,3,0,Routine mobile money transaction to a known recipient.,0
+737,PAYMENT,2004.6,C1000000909,17014.1,15009.5,M2000000909,42127.73,44132.33,1640,3,0,Routine mobile money transaction to a known recipient.,0
+249,TRANSFER,2077.49,C1000000910,59821.08,57743.59,M2000000910,32131.4,34208.89,1384,1,0,Routine mobile money transaction to a known recipient.,0
+66,PAYMENT,2185.87,C1000000911,78268.09,76082.22,M2000000911,1940.65,4126.52,2872,3,0,Routine mobile money transaction to a known recipient.,0
+61,PAYMENT,3608.4,C1000000912,49894.71,46286.3,M2000000912,43870.37,47478.77,1906,1,0,Routine mobile money transaction to a known recipient.,0
+102,PAYMENT,795.28,C1000000913,27867.7,27072.41,M2000000913,11997.45,12792.73,1289,0,0,Routine mobile money transaction to a known recipient.,0
+321,CASH_OUT,4482.44,C1000000914,72047.11,67564.66,M2000000914,41042.01,45524.46,2632,2,0,Routine mobile money transaction to a known recipient.,0
+111,TRANSFER,13404.76,C1000000915,41782.41,28377.65,M2000000915,17305.43,30710.19,5,4,0,Several transactions completed within one hour.,1
+23,CASH_IN,1213.81,C1000000916,20842.61,19628.8,M2000000916,30333.08,31546.89,2046,1,0,Routine mobile money transaction to a known recipient.,0
+550,PAYMENT,4329.57,C1000000917,38858.45,34528.88,M2000000917,37382.59,41712.16,2146,2,0,Routine mobile money transaction to a known recipient.,0
+196,PAYMENT,1555.57,C1000000918,12248.73,10693.16,M2000000918,36635.01,38190.58,742,0,0,Routine mobile money transaction to a known recipient.,0
+652,TRANSFER,11850.27,C1000000919,60742.95,48892.68,M2000000919,22286.49,34136.76,10,9,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+11,TRANSFER,4984.07,C1000000920,30272.03,25287.96,M2000000920,29540.79,34524.86,2121,3,0,Routine mobile money transaction to a known recipient.,0
+257,TRANSFER,11777.49,C1000000921,74304.54,62527.04,M2000000921,1017.05,12794.55,62,6,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+606,CASH_IN,2243.37,C1000000922,49436.12,47192.75,M2000000922,13639.69,15883.07,926,2,0,Routine mobile money transaction to a known recipient.,0
+172,CASH_IN,4015.25,C1000000923,91528.3,87513.05,M2000000923,47165.51,51180.76,103,1,0,Routine mobile money transaction to a known recipient.,0
+74,DEBIT,3172.65,C1000000924,41869.38,38696.73,M2000000924,12114.67,15287.31,2760,2,0,Routine mobile money transaction to a known recipient.,0
+321,CASH_OUT,1831.59,C1000000925,12070.7,10239.11,M2000000925,25184.59,27016.18,1077,1,1,Funds transferred to a recipient with no previous transaction history.,0
+719,CASH_IN,4606.6,C1000000926,5854.87,1248.27,M2000000926,12890.54,17497.15,2874,0,0,Routine mobile money transaction to a known recipient.,0
+297,TRANSFER,18395.54,C1000000927,54794.69,36399.15,M2000000927,14150.03,32545.58,19,11,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+210,TRANSFER,2415.11,C1000000928,34412.07,31996.96,M2000000928,16005.51,18420.62,2714,3,1,Funds transferred to a recipient with no previous transaction history.,0
+335,PAYMENT,1384.4,C1000000929,99635.55,98251.16,M2000000929,9560.53,10944.92,293,3,0,Routine mobile money transaction to a known recipient.,0
+299,CASH_IN,150.67,C1000000930,25144.26,24993.59,M2000000930,5254.88,5405.55,342,1,0,Routine mobile money transaction to a known recipient.,0
+447,CASH_OUT,2590.42,C1000000931,6025.85,3435.43,M2000000931,35050.56,37640.98,2469,0,0,Routine mobile money transaction to a known recipient.,0
+569,PAYMENT,2464.42,C1000000932,50789.52,48325.1,M2000000932,3523.03,5987.45,2033,1,0,Routine mobile money transaction to a known recipient.,0
+288,CASH_OUT,4726.16,C1000000933,68773.92,64047.76,M2000000933,8109.17,12835.33,928,3,0,Routine mobile money transaction to a known recipient.,0
+351,TRANSFER,46299.14,C1000000934,16996.93,0.0,M2000000934,47288.82,93587.96,9,4,0,Several transactions completed within one hour.,1
+353,CASH_OUT,4668.63,C1000000935,25810.62,21141.99,M2000000935,22152.0,26820.63,1276,3,0,Routine mobile money transaction to a known recipient.,0
+659,CASH_OUT,3281.59,C1000000936,82944.56,79662.97,M2000000936,29215.99,32497.58,501,1,0,Routine mobile money transaction to a known recipient.,0
+604,PAYMENT,2314.41,C1000000937,74339.47,72025.05,M2000000937,20546.65,22861.06,333,3,0,Routine mobile money transaction to a known recipient.,0
+186,PAYMENT,2198.16,C1000000938,17543.34,15345.19,M2000000938,37811.68,40009.83,2105,3,1,Funds transferred to a recipient with no previous transaction history.,0
+538,CASH_OUT,2420.24,C1000000939,76223.95,73803.71,M2000000939,4840.94,7261.18,1189,0,0,Routine mobile money transaction to a known recipient.,0
+573,TRANSFER,3266.48,C1000000940,35847.01,32580.52,M2000000940,49072.38,52338.86,171,1,0,Routine mobile money transaction to a known recipient.,0
+712,CASH_OUT,2432.63,C1000000941,41092.81,38660.17,M2000000941,25096.78,27529.41,1080,1,0,Routine mobile money transaction to a known recipient.,0
+677,PAYMENT,2437.16,C1000000942,82209.63,79772.46,M2000000942,27088.02,29525.18,1807,3,0,Routine mobile money transaction to a known recipient.,0
+334,PAYMENT,4662.9,C1000000943,17874.1,13211.21,M2000000943,25919.98,30582.88,1227,2,0,Routine mobile money transaction to a known recipient.,0
+743,TRANSFER,1473.81,C1000000944,77229.61,75755.8,M2000000944,21016.67,22490.48,1374,2,0,Routine mobile money transaction to a known recipient.,0
+244,PAYMENT,862.13,C1000000945,63107.29,62245.16,M2000000945,28287.37,29149.5,385,0,0,Routine mobile money transaction to a known recipient.,0
+221,CASH_IN,2747.69,C1000000946,96957.13,94209.45,M2000000946,12759.11,15506.8,1126,0,1,Funds transferred to a recipient with no previous transaction history.,0
+124,TRANSFER,558.99,C1000000947,5884.48,5325.49,M2000000947,22119.69,22678.68,1159,2,0,Routine mobile money transaction to a known recipient.,0
+217,CASH_OUT,4439.17,C1000000948,71108.75,66669.58,M2000000948,8228.91,12668.07,1781,2,0,Routine mobile money transaction to a known recipient.,0
+734,DEBIT,4098.94,C1000000949,55533.63,51434.69,M2000000949,14225.6,18324.54,2969,3,1,Funds transferred to a recipient with no previous transaction history.,0
+395,PAYMENT,4315.23,C1000000950,46821.06,42505.84,M2000000950,41660.48,45975.71,1178,0,0,Routine mobile money transaction to a known recipient.,0
+459,CASH_OUT,2766.17,C1000000951,92872.81,90106.64,M2000000951,39283.46,42049.62,1681,3,1,Funds transferred to a recipient with no previous transaction history.,0
+640,CASH_OUT,3353.07,C1000000952,12528.71,9175.64,M2000000952,9574.48,12927.55,294,2,0,Routine mobile money transaction to a known recipient.,0
+498,DEBIT,1610.35,C1000000953,7226.13,5615.78,M2000000953,21508.8,23119.15,893,3,1,Funds transferred to a recipient with no previous transaction history.,0
+571,PAYMENT,2163.61,C1000000954,59179.69,57016.08,M2000000954,2678.83,4842.43,346,0,0,Routine mobile money transaction to a known recipient.,0
+56,TRANSFER,2642.2,C1000000955,93129.08,90486.88,M2000000955,47491.46,50133.67,1922,0,0,Routine mobile money transaction to a known recipient.,0
+643,PAYMENT,3614.64,C1000000956,51814.23,48199.58,M2000000956,8035.67,11650.31,2137,0,0,Routine mobile money transaction to a known recipient.,0
+420,CASH_OUT,2442.46,C1000000957,17258.46,14815.99,M2000000957,21515.82,23958.29,2550,0,0,Routine mobile money transaction to a known recipient.,0
+178,DEBIT,3353.15,C1000000958,72820.59,69467.44,M2000000958,24000.93,27354.08,1557,2,0,Routine mobile money transaction to a known recipient.,0
+704,TRANSFER,24883.21,C1000000959,5512.86,0.0,M2000000959,33425.25,58308.45,33,10,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+601,CASH_IN,3277.99,C1000000960,28369.98,25091.99,M2000000960,26604.34,29882.33,1178,0,0,Routine mobile money transaction to a known recipient.,0
+415,DEBIT,1047.14,C1000000961,75124.32,74077.18,M2000000961,9456.93,10504.07,2676,0,0,Routine mobile money transaction to a known recipient.,0
+647,CASH_OUT,4309.51,C1000000962,38469.34,34159.84,M2000000962,11702.89,16012.4,326,0,1,Funds transferred to a recipient with no previous transaction history.,0
+631,TRANSFER,983.32,C1000000963,53362.77,52379.45,M2000000963,41484.78,42468.11,562,3,0,Routine mobile money transaction to a known recipient.,0
+549,PAYMENT,2567.76,C1000000964,72131.04,69563.28,M2000000964,47032.0,49599.76,1986,0,0,Routine mobile money transaction to a known recipient.,0
+81,TRANSFER,5608.28,C1000000965,12219.38,6611.11,M2000000965,33939.41,39547.69,80,5,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+322,TRANSFER,993.56,C1000000966,67203.22,66209.66,M2000000966,19504.3,20497.86,2200,0,0,Routine mobile money transaction to a known recipient.,0
+2,PAYMENT,1872.3,C1000000967,22962.38,21090.07,M2000000967,45045.39,46917.69,2070,2,0,Routine mobile money transaction to a known recipient.,0
+670,PAYMENT,1497.31,C1000000968,29987.45,28490.15,M2000000968,8180.42,9677.73,2775,0,0,Routine mobile money transaction to a known recipient.,0
+599,DEBIT,2948.16,C1000000969,21604.74,18656.57,M2000000969,49355.0,52303.17,994,1,0,Routine mobile money transaction to a known recipient.,0
+391,PAYMENT,3098.49,C1000000970,7299.57,4201.09,M2000000970,17430.12,20528.61,1656,3,1,Funds transferred to a recipient with no previous transaction history.,0
+123,PAYMENT,133.24,C1000000971,31430.63,31297.39,M2000000971,3080.4,3213.64,1239,1,0,Routine mobile money transaction to a known recipient.,0
+235,CASH_IN,3451.3,C1000000972,19301.74,15850.44,M2000000972,23452.0,26903.3,930,2,1,Funds transferred to a recipient with no previous transaction history.,0
+311,CASH_OUT,3351.36,C1000000973,61726.08,58374.72,M2000000973,21209.25,24560.61,915,0,0,Routine mobile money transaction to a known recipient.,0
+300,DEBIT,2585.51,C1000000974,33952.29,31366.77,M2000000974,9090.42,11675.94,1646,2,0,Routine mobile money transaction to a known recipient.,0
+260,CASH_IN,3085.11,C1000000975,44498.61,41413.5,M2000000975,23458.87,26543.98,1950,3,0,Routine mobile money transaction to a known recipient.,0
+501,PAYMENT,3673.8,C1000000976,71784.21,68110.42,M2000000976,10806.3,14480.1,2723,3,0,Routine mobile money transaction to a known recipient.,0
+100,DEBIT,4089.65,C1000000977,86777.03,82687.38,M2000000977,272.19,4361.84,602,0,0,Routine mobile money transaction to a known recipient.,0
+387,CASH_IN,3199.92,C1000000978,66251.89,63051.97,M2000000978,16983.03,20182.95,477,1,0,Routine mobile money transaction to a known recipient.,0
+122,PAYMENT,3805.43,C1000000979,23535.34,19729.91,M2000000979,44630.57,48435.99,541,2,0,Routine mobile money transaction to a known recipient.,0
+61,CASH_OUT,3023.98,C1000000980,62737.46,59713.48,M2000000980,20235.29,23259.28,2114,2,1,Funds transferred to a recipient with no previous transaction history.,0
+333,CASH_OUT,4981.52,C1000000981,8811.84,3830.32,M2000000981,45072.34,50053.86,2927,0,0,Routine mobile money transaction to a known recipient.,0
+671,TRANSFER,4173.8,C1000000982,32684.44,28510.64,M2000000982,16808.01,20981.81,1420,0,0,Routine mobile money transaction to a known recipient.,0
+479,CASH_OUT,28073.75,C1000000983,68404.48,40330.73,M2000000983,638.27,28712.02,46,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+737,CASH_IN,484.52,C1000000984,12700.66,12216.14,M2000000984,35822.65,36307.17,653,3,1,Funds transferred to a recipient with no previous transaction history.,0
+701,CASH_OUT,41591.75,C1000000985,15388.81,0.0,M2000000985,19864.56,61456.31,67,10,0,Several transactions completed within one hour.,1
+637,CASH_OUT,1365.82,C1000000986,52843.89,51478.07,M2000000986,43354.0,44719.82,1721,2,1,Funds transferred to a recipient with no previous transaction history.,0
+39,PAYMENT,2718.96,C1000000987,17329.38,14610.42,M2000000987,27840.92,30559.88,1019,0,0,Routine mobile money transaction to a known recipient.,0
+383,CASH_OUT,3037.38,C1000000988,99570.94,96533.56,M2000000988,1128.43,4165.81,378,3,0,Routine mobile money transaction to a known recipient.,0
+115,PAYMENT,2446.67,C1000000989,76094.28,73647.61,M2000000989,39196.43,41643.09,888,3,0,Routine mobile money transaction to a known recipient.,0
+408,PAYMENT,3292.37,C1000000990,79991.04,76698.67,M2000000990,36169.73,39462.1,617,1,0,Routine mobile money transaction to a known recipient.,0
+416,PAYMENT,2143.25,C1000000991,26335.33,24192.07,M2000000991,25009.9,27153.15,2776,0,0,Routine mobile money transaction to a known recipient.,0
+258,TRANSFER,6648.34,C1000000992,42399.78,35751.44,M2000000992,9593.66,16242.0,84,8,0,Several transactions completed within one hour.,1
+350,PAYMENT,2095.36,C1000000993,79055.51,76960.15,M2000000993,12629.3,14724.66,2627,0,0,Routine mobile money transaction to a known recipient.,0
+421,TRANSFER,9736.93,C1000000994,86280.94,76544.01,M2000000994,26534.76,36271.69,82,7,1,Multiple transactions sent to an unfamiliar recipient within a short period.,1
+37,DEBIT,951.27,C1000000995,82007.37,81056.09,M2000000995,36776.04,37727.31,262,3,0,Routine mobile money transaction to a known recipient.,0
+700,CASH_IN,3605.88,C1000000996,84062.72,80456.84,M2000000996,13739.89,17345.77,470,3,0,Routine mobile money transaction to a known recipient.,0
+580,CASH_IN,1842.18,C1000000997,33313.74,31471.56,M2000000997,20604.83,22447.0,1297,1,1,Funds transferred to a recipient with no previous transaction history.,0
+273,PAYMENT,3574.79,C1000000998,73409.66,69834.86,M2000000998,33799.62,37374.42,186,0,0,Routine mobile money transaction to a known recipient.,0
+517,PAYMENT,1920.86,C1000000999,62793.25,60872.4,M2000000999,22217.61,24138.47,297,2,0,Routine mobile money transaction to a known recipient.,0
