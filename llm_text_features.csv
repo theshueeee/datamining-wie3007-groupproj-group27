@@ -1,0 +1,5 @@
+,risk_level,risk_score,unfamiliar_recipient
+Routine mobile money transaction to a known recipient.,0.0,0.003,0.0
+Funds transferred to a recipient with no previous transaction history.,2.0,0.918,1.0
+Multiple transactions sent to an unfamiliar recipient within a short period.,2.0,0.975,1.0
+Several transactions completed within one hour.,1.0,0.778,0.0
